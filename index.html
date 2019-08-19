@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.statically.io/gh/isradeleon/coraline/0.5.2/coraline-v0.5.2/coraline.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css">
+    <style>
+    .special{                
+        -webkit-clip-path: polygon(0 0, 56% 0, 33% 100%, 0% 100%);
+        clip-path: polygon(0 0, 56% 0, 33% 100%, 0% 100%);
+    }
+    </style>
+</head>
+<body>
+    <nav class="navbar fixed box-shadow-3" style="border: none;">
+
+        <!-- CSS animated menu icon -->
+        <input class="menu-toggle" type="checkbox" id="menu1">
+        <label class="burger-btn" for="menu1">
+            <span class="burger-icon"></span>
+        </label>
+    
+        <!-- This link will stay here on mobile and tablet -->
+        <a class="btn inverted dark" href="/">isradeleon</a>
+    
+        <!-- This content will be responsive on mobile and tablet -->
+        <div class="navbar-content">
+            <div class="navbar-end">
+                <a class="link" href="#">Link 1</a>
+                <a class="link" href="#">Link 2</a>
+                <a class="link" href="#">Link 3</a>
+                <a class="link" href="#">Link 4</a>
+            </div>
+    
+        </div>
+    
+    </nav>
+
+    <div class="site-section white">
+        <div class="special" style="position: absolute; top: 0; bottom: 0; right: 0; left: 0; background-color: #eaeaea; z-index: 0;"></div>
+        <div class="container" style="z-index: 1;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: center;">
+                <div
+                style="background-image: url(pic.jpg); background-position: right;" 
+                class="circular-img profile box-shadow-3"></div>
+                <div style="padding: 0 20px;">
+                    <h1>Software engineer</h1>
+                    <p>
+                        Hi! I'm a software developer. <br> I work in tech since 2017, and this is my portfolio website.
+                    </p>
+                    <p style="padding-top: 0px; margin-top: 0px;">
+                        <a target="_blank" href="https://www.instagram.com/isradeleon_/" class="btn inverted radius small secondary">
+                            <i style="font-size: 1.1rem;" class="text-size-1 fab fa-instagram"></i>
+                        </a>
+                        <a target="_blank" href="https://github.com/isradeleon" class="btn inverted radius small secondary">
+                            <i style="font-size: 1.1rem;" class="text-size-1 fab fa-github"></i>
+                        </a>
+                        <a target="_blank" href="https://codepen.io/isradeleon" class="btn inverted radius small secondary">
+                            <i style="font-size: 1.1rem;" class="text-size-1 fab fa-codepen"></i>
+                        </a>
+                        <a target="_blank" href="https://www.linkedin.com/in/isradeleon/" class="btn inverted radius small secondary">
+                            <i style="font-size: 1.1rem;" class="text-size-1 fab fa-linkedin"></i>
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
