@@ -40,7 +40,7 @@
     </style>
 </head>
 <body>
-    <nav class="navbar fixed box-shadow-3" style="border: none;">
+    <nav class="navbar fixed box-shadow-3" style="border: none; background-color: rgba(255, 255, 255, 0.98)">
 
         <!-- CSS animated menu icon -->
         <input class="menu-toggle" type="checkbox" id="menu1">
@@ -49,21 +49,26 @@
         </label>
     
         <!-- This link will stay here on mobile and tablet -->
-        <a class="btn inverted dark" href="/">isradeleon</a>
+        <a class="btn inverted dark small" href="#isradeleon">isradeleon</a>
     
         <!-- This content will be responsive on mobile and tablet -->
         <div class="navbar-content">
             <div class="navbar-end">
-                <a class="link" href="#">Link 1</a>
-                <a class="link" href="#">Link 2</a>
-                <a class="link" href="#">Link 3</a>
-                <a class="link" href="#">Link 4</a>
+                <a class="link text-secondary text-size-s" href="#technologies">
+                    <i class="fab fa-css3-alt"></i>
+                    Technologies
+                </a>
+                <a class="link text-secondary text-size-s" href="#portfolio">
+                    <i class="fab fa-git-alt"></i>
+                    Portfolio
+                </a>
             </div>
     
         </div>
     
     </nav>
-    <div class="site-section white" style="position: relative;">
+
+    <div id="isradeleon" class="site-section white" style="position: relative;">
         
         <div class="special-background"></div>
 
@@ -73,21 +78,22 @@
                 style="background-image: url(pic.jpg); background-position: right;" 
                 class="circular-img profile box-shadow-3"></div>
                 <div style="padding: 0 20px;">
-                    <h1>Software engineer</h1>
-                    <p class="text-size-6">
-                        Hi! I'm a software developer. <br> I work in tech since 2017, and this is my portfolio website.
+                    <h1 class="main-title">Web Developer</h1>
+                    <p class="">
+                        Hi! I'm Isra de Leon, I'm a software engineer.
+                        <br> I work in tech since 2017, this is my portfolio website.
                     </p>
                     <p style="padding-top: 0px; margin-top: 0px;">
-                        <a target="_blank" href="https://www.instagram.com/isradeleon_/" class="btn text-white radius box-shadow-3 small secondary">
+                        <a target="_blank" href="https://www.instagram.com/isradeleon_/" class="btn text-white inverted small secondary">
                             <i style="font-size: 1.1rem;" class="fab fa-instagram"></i>
                         </a>
-                        <a target="_blank" href="https://github.com/isradeleon" class="btn text-white radius box-shadow-3 small secondary">
+                        <a target="_blank" href="https://github.com/isradeleon" class="btn text-white inverted small secondary">
                             <i style="font-size: 1.1rem;" class="fab fa-github"></i>
                         </a>
-                        <a target="_blank" href="https://codepen.io/isradeleon" class="btn text-white radius box-shadow-3 small secondary">
+                        <a target="_blank" href="https://codepen.io/isradeleon" class="btn text-white inverted small secondary">
                             <i style="font-size: 1.1rem;" class="fab fa-codepen"></i>
                         </a>
-                        <a target="_blank" href="https://www.linkedin.com/in/isradeleon/" class="btn text-white radius box-shadow-3 small secondary">
+                        <a target="_blank" href="https://www.linkedin.com/in/isradeleon/" class="btn text-white inverted small secondary">
                             <i style="font-size: 1.1rem;" class="fab fa-linkedin"></i>
                         </a>
                     </p>
@@ -96,7 +102,7 @@
         </div>
     </div>
 
-    <div class="site-section">
+    <div id="technologies" class="site-section">
         <div class="container below-navbar text-center technologies">
             <h2>Technologies</h2>
             <p class="below-title">Some of the technologies I have worked with:</p>
@@ -142,7 +148,7 @@
         </div>
     </div>
 
-    <div class="site-section white">
+    <div id="portfolio" class="site-section white">
         <div class="container below-navbar text-center">
             <h2>Some of my work</h2>
             <p class="below-title">Personal and open source projects:</p>
