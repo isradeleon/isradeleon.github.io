@@ -7,6 +7,7 @@
     <title>Portfolio</title>
     <link rel="stylesheet" href="https://cdn.statically.io/gh/isradeleon/coraline/0.5.2/coraline-v0.5.2/coraline.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.rawgit.com/konpa/devicon/df6431e323547add1b4cf45992913f15286456d3/devicon.min.css">
     <style>
     .special-background{                
         /* -webkit-clip-path: polygon(0 0, 56% 0, 33% 100%, 0% 100%);
@@ -16,7 +17,25 @@
         clip-path: polygon(0 0, 0% 100%, 100% 0);
 
         position: absolute; top: 0; bottom: 0; right: 0; left: 0; 
-        background-color: #eaeaea; z-index: 0;
+        background-color: #fafafa; z-index: 0;
+    }
+    .card{
+        transition: all ease .2s;
+        cursor: pointer;
+    }
+    .card:hover{
+        box-shadow: 0px 1px 15px rgba(0, 0, 0, 0.2);
+        transform: scale(1.02);
+    }
+    .technologies *[class*='devicon']{
+        font-size: 3.5rem;
+        margin: 0.5rem;
+        line-height: 5rem;
+    }
+    .user-actions *[class*='devicon']{
+        font-size: 1.3rem;
+        margin: 0.5rem;
+        line-height: 1.3rem;
     }
     </style>
 </head>
@@ -49,7 +68,7 @@
         <div class="special-background"></div>
 
         <div class="container below-navbar" style="z-index: 0;">
-            <div class="" style="display: flex; flex-wrap: wrap; justify-content: center;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: center;">
                 <div
                 style="background-image: url(pic.jpg); background-position: right;" 
                 class="circular-img profile box-shadow-3"></div>
@@ -77,8 +96,109 @@
         </div>
     </div>
 
+    <div class="site-section">
+        <div class="container below-navbar text-center technologies">
+            <h2>Technologies</h2>
+            <p class="below-title">Some of the technologies I have worked with:</p>
+            <div class="grid">
+                <div class="col-6">
+                    <h5>Frontend</h5>
+                    <i class="devicon-html5-plain-wordmark colored"></i>
+                    <i class="devicon-css3-plain-wordmark colored"></i>
+                    <i class="devicon-javascript-plain colored"></i>
+                    <i class="devicon-jquery-plain colored"></i>
+                    <i class="devicon-bootstrap-plain colored"></i>
+                    <i class="devicon-sass-plain colored"></i>
+                    <i class="devicon-typescript-plain colored"></i>
+                    <i class="devicon-angularjs-plain colored"></i>
+                    <i class="devicon-vuejs-plain colored"></i>
+                </div>
+                <div class="col-6">
+                    <h5>Backend</h5>
+                    <i class="devicon-laravel-plain colored"></i>
+                    <i class="devicon-codeigniter-plain colored"></i>
+                    <i class="devicon-nodejs-plain colored"></i>
+                    <i class="devicon-mysql-plain colored"></i>
+                    <i class="devicon-postgresql-plain colored"></i>
+                    <i class="devicon-mongodb-plain colored"></i>
+                    <i class="devicon-debian-plain colored"></i>
+                </div>
+
+                <div class="col-6">
+                    <h5>Mobile</h5>
+                    <i class="devicon-react-plain colored"></i>
+                    <i class="devicon-android-plain colored"></i>
+                    <i class="devicon-java-plain colored"></i>
+                </div>
+
+                <div class="col-6">
+                    <h5>Git</h5>
+                    <i class="devicon-git-plain colored"></i>
+                    <i class="devicon-github-plain colored"></i>
+                    <i class="devicon-gitlab-plain colored"></i>
+                </div>
+            </div>    
+        </div>
+    </div>
+
     <div class="site-section white">
-        
+        <div class="container below-navbar text-center">
+            <h2>Some of my work</h2>
+            <p class="below-title">Personal and open source projects:</p>
+            <div class="grid">
+                <div class="col-4 tablet-6">
+                    <a target="_blank" href="https://coralinecss.com">
+                        <div class="card box-shadow-1">
+                            <div 
+                            style="width: 100%; 
+                            padding-bottom: 70%;
+                            background-repeat: no-repeat;
+                            background-size: contain;
+                            background-position: center; 
+                            background-image: url(https://coralinecss.com/banner.png)"></div>
+                            <div class="card-content text-center">
+                                <strong class="">
+                                    Coraline framework
+                                </strong>
+                            </div>
+                            <div class="user-actions center">
+                                <i class="devicon-sass-plain colored"></i>
+                                <i class="devicon-css3-plain colored"></i>
+                                <i class="devicon-javascript-plain colored"></i>
+                                <i class="devicon-git-plain colored"></i>
+                                <i class="devicon-github-plain colored"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-4 tablet-6">
+                    <a target="_blank" href="http://playmeweb.com">
+                        <div class="card box-shadow-1">
+                            <div 
+                            style="width: 100%; 
+                            padding-bottom: 70%;
+                            background-repeat: no-repeat;
+                            background-size: cover;
+                            background-position: center; 
+                            background-image: url(playme.png)"></div>
+                            <div class="card-content text-center">
+                                <strong class="">
+                                    Playme Video Platform
+                                </strong>
+                            </div>
+                            <div class="user-actions center">
+                                <i class="devicon-angularjs-plain colored"></i>
+                                <i class="devicon-typescript-plain colored"></i>
+                                <i class="devicon-html5-plain colored"></i>
+                                <i class="devicon-css3-plain colored"></i>
+                                <i class="devicon-git-plain colored"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
     </div>
 </body>
 </html>
