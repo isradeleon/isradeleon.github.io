@@ -1,0 +1,33 @@
+.site-section{
+    position: relative;
+}
+.site-section>.container{
+    z-index: 0;
+}
+.special-background{                
+    -webkit-clip-path: polygon(0 0, 0% 100%, 100% 0);
+    clip-path: polygon(0 0, 0% 100%, 100% 0);
+    position: absolute; top: 0; bottom: 0; right: 0; left: 0; 
+    background-color: #fafafa; z-index: 0;
+}
+.special-background.white{
+    background-color: white;
+}
+.card{
+    transition: all ease .2s;
+    cursor: pointer;
+}
+.card:hover{
+    box-shadow: 0px 1px 15px rgba(0, 0, 0, 0.2);
+    transform: scale(1.02);
+}
+.technologies *[class*='devicon']{
+    font-size: 3.5rem;
+    margin: 0.5rem;
+    line-height: 5rem;
+}
+.user-actions *[class*='devicon']{
+    font-size: 1.3rem;
+    margin: 0.5rem;
+    line-height: 1.3rem;
+}
