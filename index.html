@@ -19,6 +19,9 @@
         position: absolute; top: 0; bottom: 0; right: 0; left: 0; 
         background-color: #fafafa; z-index: 0;
     }
+    .special-background.white{
+        background-color: white;
+    }
     .card{
         transition: all ease .2s;
         cursor: pointer;
@@ -103,8 +106,10 @@
         </div>
     </div>
 
-    <div id="technologies" class="site-section">
-        <div class="container below-navbar text-center technologies">
+    <div id="technologies" class="site-section white" style="position: relative;">
+        <div class="special-background"></div>
+
+        <div style="z-index: 0;" class="container below-navbar text-center technologies">
             <h2>Technologies</h2>
             <p class="below-title">I have worked with many technologies, here are most of them:</p>
             <div class="grid">
@@ -149,8 +154,10 @@
         </div>
     </div>
 
-    <div id="portfolio" class="site-section white">
-        <div class="container below-navbar text-center">
+    <div id="portfolio" class="site-section white" style="position: relative;">
+        <div class="special-background"></div>
+
+        <div style="z-index: 0;" class="container below-navbar text-center">
             <h2>Some of my work</h2>
             <p class="below-title">Here are some of my personal and open source projects:</p>
             <div class="grid">
