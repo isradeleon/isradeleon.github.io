@@ -1,5 +1,8 @@
-.site-section{
-    position: relative;
+a.hoverable *{
+    transition: all ease .3s;
+}
+a.hoverable:hover *{
+    color: #2d3436;
 }
 .site-section>.container{
     z-index: 0;
