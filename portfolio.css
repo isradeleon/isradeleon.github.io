@@ -34,3 +34,6 @@ a.hoverable:hover *{
     margin: 0.5rem;
     line-height: 1.3rem;
 }
+.link:hover{
+    background: none;
+}
