@@ -27,7 +27,7 @@ a.hoverable:hover *{
 }
 .technologies *[class*='devicon']{
     font-size: 3.5rem;
-    margin: 0.5rem;
+    margin: 0.7rem;
     line-height: 5rem;
 }
 .user-actions *[class*='devicon']{
