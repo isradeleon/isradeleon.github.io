@@ -13,6 +13,8 @@
     <link rel="stylesheet" href="https://cdn.statically.io/gh/isradeleon/coraline/0.5.3/coraline-v0.5.3/coraline.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.rawgit.com/konpa/devicon/df6431e323547add1b4cf45992913f15286456d3/devicon.min.css">
+    <link href="https://cdn.statically.io/gh/isradeleon/flexboxlayout/1.0.0/production/flexboxlayout.min.css" rel="stylesheet">
+    
     <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
@@ -86,46 +88,56 @@
     <div id="technologies" class="site-section white">
         <div style="transform: rotate(180deg);" class="special-background"></div>
 
-        <div class="container below-navbar text-center technologies">
-            <h2>Technologies</h2>
-            <p class="below-title text-gray">I've worked with many technologies, here are most of them:</p>
+        <div class="container below-navbar technologies">
             <div class="grid">
+                <div class="col-12">
+                    <h1>Technologies</h1>
+                    <p class="below-title text-gray">Through my career, I have worked with backend, frontend and mobile technologies.</p>
+                </div>
                 <div class="col-6">
                     <h6>Frontend</h6>
-                    <i class="devicon-html5-plain-wordmark colored"></i>
-                    <i class="devicon-css3-plain-wordmark colored"></i>
-                    <i class="devicon-javascript-plain colored"></i>
-                    <i class="devicon-jquery-plain-wordmark colored"></i>
-                    <i class="devicon-bootstrap-plain-wordmark colored"></i>
-                    <i class="devicon-sass-plain colored"></i>
-                    <i class="devicon-typescript-plain colored"></i>
-                    <i class="devicon-angularjs-plain colored"></i>
-                    <i class="devicon-vuejs-plain-wordmark colored"></i>
+                    <div style="padding: 0px 15px;" class="flex wrap">
+                        <i class="devicon-html5-plain-wordmark colored"></i>
+                        <i class="devicon-css3-plain-wordmark colored"></i>
+                        <i class="devicon-javascript-plain colored"></i>
+                        <i class="devicon-jquery-plain-wordmark colored"></i>
+                        <i class="devicon-bootstrap-plain-wordmark colored"></i>
+                        <i class="devicon-sass-plain colored"></i>
+                        <i class="devicon-typescript-plain colored"></i>
+                        <i class="devicon-angularjs-plain colored"></i>
+                        <i class="devicon-vuejs-plain-wordmark colored"></i>
+                    </div>
                 </div>
                 <div class="col-6">
                     <h6>Backend</h6>
-                    <i class="devicon-laravel-plain-wordmark colored"></i>
-                    <i class="devicon-codeigniter-plain-wordmark colored"></i>
-                    <i class="devicon-nodejs-plain colored"></i>
-                    <i class="devicon-mysql-plain-wordmark colored"></i>
-                    <i class="devicon-postgresql-plain-wordmark colored"></i>
-                    <i class="devicon-mongodb-plain-wordmark colored"></i>
-                    <i class="devicon-debian-plain-wordmark colored"></i>
+                    <div style="padding: 0px 15px;" class="flex wrap">
+                        <i class="devicon-laravel-plain-wordmark colored"></i>
+                        <i class="devicon-codeigniter-plain-wordmark colored"></i>
+                        <i class="devicon-nodejs-plain colored"></i>
+                        <i class="devicon-mysql-plain-wordmark colored"></i>
+                        <i class="devicon-postgresql-plain-wordmark colored"></i>
+                        <i class="devicon-mongodb-plain-wordmark colored"></i>
+                        <i class="devicon-debian-plain-wordmark colored"></i>
+                    </div>
                 </div>
 
                 <div class="col-6">
                     <h6>Mobile</h6>
-                    <i class="devicon-react-plain colored"></i>
-                    <i class="devicon-android-plain-wordmark colored"></i>
-                    <i class="devicon-java-plain-wordmark colored"></i>
+                    <div style="padding: 0px 15px;" class="flex wrap">
+                        <i class="devicon-react-plain colored"></i>
+                        <i class="devicon-android-plain-wordmark colored"></i>
+                        <i class="devicon-java-plain-wordmark colored"></i>
+                    </div>
                 </div>
 
                 <div class="col-6">
                     <h6>Git</h6>
-                    <i class="devicon-git-plain colored"></i>
-                    <i class="devicon-github-plain-wordmark colored"></i>
-                    <i class="devicon-gitlab-plain-wordmark colored"></i>
-                    <i class="devicon-bitbucket-plain-wordmark colored"></i>
+                    <div style="padding: 0px 15px;" class="flex wrap">
+                        <i class="devicon-git-plain colored"></i>
+                        <i class="devicon-github-plain-wordmark colored"></i>
+                        <i class="devicon-gitlab-plain-wordmark colored"></i>
+                        <i class="devicon-bitbucket-plain-wordmark colored"></i>
+                    </div>
                 </div>
             </div>    
         </div>
@@ -133,13 +145,15 @@
 
     <div id="portfolio" class="site-section white">
 
-        <div class="container-fluid below-navbar text-center" style="padding-right: 10px; padding-left: 10px;">
-            <h2>My work</h2>
-            <p class="below-title text-gray">Here are some of my personal and open source projects:</p>
+        <div class="container-fluid below-navbar" style="padding-right: 10px; padding-left: 10px;">
             <div class="grid">
+                <div class="col-12">
+                    <h1>My work</h1>
+                    <p class="below-title text-gray">Here are some of my personal and open source projects.</p>
+                </div>
                 <div class="col-4 tablet-6">
                     <a target="_blank" href="https://coralinecss.com">
-                        <div class="card box-shadow-2">
+                        <div class="card">
                             <div 
                             style="width: 100%; 
                             padding-bottom: 70%;
@@ -147,16 +161,15 @@
                             background-size: contain;
                             background-position: center; 
                             background-image: url(https://coralinecss.com/banner.png)"></div>
-                            <div class="card-content text-center">
+                            <div class="card-content text-left">
                                 <strong class="">
                                     Coraline framework
                                 </strong>
                             </div>
-                            <div class="user-actions center">
+                            <div class="user-actions left">
                                 <i class="devicon-sass-plain colored"></i>
                                 <i class="devicon-css3-plain colored"></i>
                                 <i class="devicon-javascript-plain colored"></i>
-                                <i class="devicon-git-plain colored"></i>
                                 <i class="devicon-github-plain colored"></i>
                             </div>
                         </div>
@@ -165,7 +178,7 @@
 
                 <div class="col-4 tablet-6">
                     <a target="_blank" href="http://playmeweb.com">
-                        <div class="card box-shadow-2">
+                        <div class="card">
                             <div 
                             style="width: 100%; 
                             padding-bottom: 70%;
@@ -173,17 +186,16 @@
                             background-size: cover;
                             background-position: center; 
                             background-image: url(playme.png)"></div>
-                            <div class="card-content text-center">
+                            <div class="card-content text-left">
                                 <strong class="">
                                     Playme Video Platform
                                 </strong>
                             </div>
-                            <div class="user-actions center">
+                            <div class="user-actions left">
                                 <i class="devicon-angularjs-plain colored"></i>
                                 <i class="devicon-typescript-plain colored"></i>
                                 <i class="devicon-html5-plain colored"></i>
                                 <i class="devicon-css3-plain colored"></i>
-                                <i class="devicon-git-plain colored"></i>
                             </div>
                         </div>
                     </a>
@@ -191,7 +203,7 @@
 
                 <div class="col-4 tablet-6">
                     <a target="_blank" href="flexboxlayout.html">
-                        <div class="card box-shadow-2">
+                        <div class="card">
                             <div 
                             style="width: 100%; 
                             padding-bottom: 70%;
@@ -199,14 +211,14 @@
                             background-size: cover;
                             background-position: center; 
                             background-image: url(flexbanner.png)"></div>
-                            <div class="card-content text-center">
+                            <div class="card-content text-left">
                                 <strong class="">
                                     Flexbox Layout
                                 </strong>
                             </div>
-                            <div class="user-actions center">
+                            <div class="user-actions left">
                                 <i class="devicon-css3-plain colored"></i>
-                                <i class="devicon-git-plain colored"></i>
+                                <i class="devicon-html5-plain colored"></i>
                                 <i class="devicon-github-plain colored"></i>
                             </div>
                         </div>
@@ -215,7 +227,7 @@
 
                 <div class="col-4 tablet-6">
                     <a target="_blank" href="github-portfolio.html">
-                        <div class="card box-shadow-2">
+                        <div class="card">
                             <div 
                             style="width: 100%; 
                             padding-bottom: 70%;
@@ -223,16 +235,40 @@
                             background-size: cover;
                             background-position: center; 
                             background-image: url(github-portfolio.png)"></div>
-                            <div class="card-content text-center">
+                            <div class="card-content text-left">
                                 <strong class="">
                                     Github portfolio generator
                                 </strong>
                             </div>
-                            <div class="user-actions center">
+                            <div class="user-actions left">
                                 <i class="devicon-vuejs-plain colored"></i>
                                 <i class="devicon-javascript-plain colored"></i>
                                 <i class="devicon-css3-plain colored"></i>
-                                <i class="devicon-git-plain colored"></i>
+                                <i class="devicon-github-plain colored"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-4 tablet-6">
+                    <a target="_blank" href="https://github.com/isradeleon/Notify-Android">
+                        <div class="card">
+                            <div 
+                            style="width: 100%; 
+                            padding-bottom: 70%;
+                            background-repeat: no-repeat;
+                            background-size: cover;
+                            background-position: center; 
+                            background-image: url(notify-android.png)"></div>
+                            <div class="card-content text-left">
+                                <strong class="">
+                                    Notify-Android library
+                                </strong>
+                            </div>
+                            <div class="user-actions left">
+                                <i class="devicon-android-plain colored"></i>
+                                <i class="devicon-java-plain colored"></i>
+                                <i class="devicon-gradle-plain colored"></i>
                                 <i class="devicon-github-plain colored"></i>
                             </div>
                         </div>
@@ -242,19 +278,22 @@
         </div>
     </div>
 
-    <div id="about" class="site-section white" style="background: transparent;">
+    <div id="about" class="site-section white">
         
         <div class="container below-navbar">
             <div class="grid">
                 <div class="col-6 tablet-12 text-center">
-                    <img style="position: relative; max-width: 390px; width: 90%; margin: auto;" src="responsive.png" alt="">
+                    <!-- <img style="position: relative; max-width: 390px; width: 90%; margin: auto;" 
+                    src="https://d1nuw15ac20b2a.cloudfront.net/wp-content/uploads/2018/09/19130847/10_coding_dribbble.gif" alt=""> -->
+                    <img style="position: relative; max-width: 450px; width: 95%; margin: auto;" 
+                    src="resized.gif" alt="">
                 </div>
                 <div class="col-6 tablet-12 vertical-center">
                     <div>
-                        <h2>About me</h2>
+                        <h1>About me</h1>
                         <p class="below-title text-gray">Mexican software developer</p>
                         <p class="below-title">
-                            I studied computer engineering and graduated 
+                            I studied software engineering. I graduated 
                             in 2019. I started working as fullstack developer while I was at school, in 2017, 
                             at a software development company.
                         </p>
