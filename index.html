@@ -59,7 +59,7 @@
             style="background-image: url(pic7.jpg); background-position: right;"></div>
             
             <h1 style="margin-top: 0;" class="main-title">Isra de Leon</h1>
-            <span class="below-title text-gray">Frontend, Backend & Mobile developer</span>
+            <p id="developer" class="below-title text-bold"></p>
             
             <p>
                 Hi! I'm a software engineer and I've been working in tech since 2017
@@ -302,7 +302,7 @@
                             free time working on personal and open source projects. 
                         </p>
                         <p>
-                            You may contact me if you want we to work together:
+                            Contact me if you want we to work together!
                         </p>
                         <p class="text-size-5 text-right text-secondary">
                             <a class="hoverable" target="_blank" href="https://www.instagram.com/isradeleon_/">
@@ -331,7 +331,7 @@
         <div class="container text-size-xs">
             <p>Copyright © 2019 Isra de Leon</p>
             <p>Website built with <a target="_blank" href="https://coralinecss.com">Coraline framework</a></p>
-            <p>Gif animation credits: <a target="_blank" href="https://dribbble.com/oshsam">Samuel Osh</a></p>
+            <p>Gif animation by <a target="_blank" href="https://dribbble.com/oshsam">Samuel Osh</a></p>
         </div>
     </footer>
 
@@ -340,6 +340,25 @@
         particlesJS.load('particles-js', 'particles.json', function() {
             console.log('callback - particles.js config loaded');
         });
+    </script>
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <script>
+        var developer = document.getElementById('developer');
+
+        var typewriter = new Typewriter(developer, {
+            loop: true
+        });
+
+        typewriter
+            .typeString('Mobile apps developer')
+            .pauseFor(2000)
+            .deleteAll()
+            .typeString('Web design & development')
+            .pauseFor(2000)
+            .deleteAll()
+            .typeString('Fullstack developer')
+            .pauseFor(2000)
+            .start();
     </script>
 </body>
 </html>

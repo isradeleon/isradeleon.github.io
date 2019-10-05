@@ -19,11 +19,12 @@ a.hoverable:hover *{
 .card{
     transition: all ease .2s;
     cursor: pointer;
+    border: none;
     /* margin-bottom: 0; */
 }
 .card:hover{
-    box-shadow: 0px 1px 15px rgba(0, 0, 0, 0.2);
-    transform: scale(1.02);
+    /* box-shadow: 0px 1px 15px rgba(0, 0, 0, 0.1); */
+    transform: scale(1.05);
 }
 .technologies *[class*='devicon']{
     font-size: 3.5rem;
