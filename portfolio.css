@@ -1,3 +1,9 @@
+.item-list{
+    margin: 10px 0px;
+}
+.item-list>i{
+    margin-right: 5px;
+}
 a.hoverable *{
     transition: all ease .3s;
 }
