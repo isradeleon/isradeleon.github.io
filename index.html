@@ -10,12 +10,19 @@
 
     <link rel="canonical" href="http://isradeleon.com">
 
-    <link rel="stylesheet" href="https://cdn.statically.io/gh/isradeleon/coraline/0.5.3/coraline-v0.5.3/coraline.min.css">
+    <link rel="stylesheet" href="https://cdn.statically.io/gh/isradeleon/coraline/0.6.1/coraline-v0.6.1/coraline.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.rawgit.com/konpa/devicon/df6431e323547add1b4cf45992913f15286456d3/devicon.min.css">
     <link href="https://cdn.statically.io/gh/isradeleon/flexboxlayout/1.0.0/production/flexboxlayout.min.css" rel="stylesheet">
     
     <link rel="stylesheet" href="portfolio1.css">
+
+    <link href="https://fonts.googleapis.com/css?family=Raleway&display=swap" rel="stylesheet"> 
+    <style>
+        body{
+            font-family: 'Raleway', sans-serif;
+        }
+    </style>
 </head>
 <body>
     <!-- <div style="position: fixed; top: 0; bottom: 0; right: 0; left: 0;" id="particles-js"></div> -->
@@ -56,10 +63,12 @@
 
         <div style="position: fixed; top: 0; bottom: 0; right: 0; left: 0;" id="particles-js"></div>
 
-        <div class="container below-navbar text-center">
+        <div class="content below-navbar text-center">
             <div
             class="circular-img profile"
-            style="background-image: url(pic8.png); background-position: right;"></div>
+            style="
+            height: 200px; width: 200px;
+            background-image: url(picv4.jpg); background-position: -45px;"></div>
             
             <h1 style="margin-top: 0;" class="main-title">Isra de Leon</h1>
             <p id="developer" class="below-title text-bold"></p>
@@ -75,9 +84,9 @@
                 <a class="hoverable" target="_blank" href="https://github.com/isradeleon">
                     <i class="fab fa-github"></i>
                 </a> • 
-                <a class="hoverable" target="_blank" href="https://twitter.com/isradeleon">
+                <!-- <a class="hoverable" target="_blank" href="https://twitter.com/isradeleon">
                     <i class="fab fa-twitter"></i>
-                </a> • 
+                </a> •  -->
                 <a class="hoverable" target="_blank" href="https://codepen.io/isradeleon">
                     <i class="fab fa-codepen"></i>
                 </a> • 
@@ -89,57 +98,64 @@
     </div>
 
     <div id="technologies" class="site-section white">
-        <div style="transform: rotate(180deg);" class="special-background"></div>
-
-        <div class="container below-navbar technologies">
+    
+        <div style="margin-top: 66px;" class="content technologies">
             <div class="grid">
                 <div class="col-12">
                     <h1>Technologies</h1>
                     <p class="below-title">I have worked with multiple frontend, backend and mobile technologies.</p>
                 </div>
-                <div class="col-6 text-center">
-                    <h6>Frontend</h6>
-                    <div style="padding: 0px 15px;" class="flex wrap justify-center">
-                        <i class="devicon-html5-plain-wordmark colored"></i>
-                        <i class="devicon-css3-plain-wordmark colored"></i>
-                        <i class="devicon-javascript-plain colored"></i>
-                        <i class="devicon-jquery-plain-wordmark colored"></i>
-                        <i class="devicon-bootstrap-plain-wordmark colored"></i>
-                        <i class="devicon-sass-plain colored"></i>
-                        <i class="devicon-typescript-plain colored"></i>
-                        <i class="devicon-angularjs-plain colored"></i>
-                        <i class="devicon-vuejs-plain-wordmark colored"></i>
+                <div class="col-6">
+                    <div style="border-left: 3px solid #74b9ff; padding-left: 20px">
+                        <h6>Frontend</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i class="devicon-html5-plain-wordmark colored"></i>
+                            <i class="devicon-css3-plain-wordmark colored"></i>
+                            <i class="devicon-javascript-plain colored"></i>
+                            <i class="devicon-jquery-plain-wordmark colored"></i>
+                            <i class="devicon-bootstrap-plain-wordmark colored"></i>
+                            <i class="devicon-sass-plain colored"></i>
+                            <i class="devicon-typescript-plain colored"></i>
+                            <i class="devicon-angularjs-plain colored"></i>
+                            <i class="devicon-vuejs-plain-wordmark colored"></i>
+                        </div>
                     </div>
                 </div>
-                <div class="col-6 text-center">
-                    <h6>Backend</h6>
-                    <div style="padding: 0px 15px;" class="flex wrap justify-center">
-                        <i class="devicon-laravel-plain-wordmark colored"></i>
-                        <i class="devicon-codeigniter-plain-wordmark colored"></i>
-                        <i class="devicon-nodejs-plain colored"></i>
-                        <i class="devicon-mysql-plain-wordmark colored"></i>
-                        <i class="devicon-postgresql-plain-wordmark colored"></i>
-                        <i class="devicon-mongodb-plain-wordmark colored"></i>
-                        <i class="devicon-debian-plain-wordmark colored"></i>
-                    </div>
-                </div>
-
-                <div class="col-6 text-center">
-                    <h6>Mobile</h6>
-                    <div style="padding: 0px 15px;" class="flex wrap justify-center">
-                        <i class="devicon-react-plain colored"></i>
-                        <i class="devicon-android-plain-wordmark colored"></i>
-                        <i class="devicon-java-plain-wordmark colored"></i>
+                <div class="col-6">
+                    <div style="border-left: 3px solid #74b9ff; padding-left: 20px">
+                        <h6>Backend</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i class="devicon-laravel-plain-wordmark colored"></i>
+                            <i class="devicon-codeigniter-plain-wordmark colored"></i>
+                            <i class="devicon-nodejs-plain colored"></i>
+                            <i class="devicon-mysql-plain-wordmark colored"></i>
+                            <i class="devicon-postgresql-plain-wordmark colored"></i>
+                            <i class="devicon-mongodb-plain-wordmark colored"></i>
+                            <i class="devicon-debian-plain-wordmark colored"></i>
+                        </div>
                     </div>
                 </div>
 
-                <div class="col-6 text-center">
-                    <h6>Git</h6>
-                    <div style="padding: 0px 15px;" class="flex wrap justify-center">
-                        <i class="devicon-git-plain colored"></i>
-                        <i class="devicon-github-plain-wordmark colored"></i>
-                        <i class="devicon-gitlab-plain-wordmark colored"></i>
-                        <i class="devicon-bitbucket-plain-wordmark colored"></i>
+                <div class="col-6">
+                    <div style="border-left: 3px solid #74b9ff; padding-left: 20px">
+                        <h6>Mobile</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i class="devicon-react-plain colored"></i>
+                            <i class="devicon-android-plain-wordmark colored"></i>
+                            <i class="devicon-java-plain-wordmark colored"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div style="border-left: 3px solid #74b9ff; padding-left: 20px">
+                        <h6>Git</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i class="devicon-git-plain colored"></i>
+                            <i class="devicon-github-plain-wordmark colored"></i>
+                            <i class="devicon-gitlab-plain-wordmark colored"></i>
+                            <i class="devicon-bitbucket-plain-wordmark colored"></i>
+                        </div>
                     </div>
                 </div>
             </div>    
@@ -148,7 +164,7 @@
 
     <div id="portfolio" class="site-section white">
 
-        <div class="container-fluid below-navbar" style="padding-right: 10px; padding-left: 10px;">
+        <div class="content" style="padding-right: 10px; padding-left: 10px; margin-top: 66px;">
             <div class="grid">
                 <div class="col-12">
                     <h1>My work</h1>
@@ -281,15 +297,13 @@
         </div>
     </div>
 
-    <div id="about" class="site-section white">
+    <div id="about" class="site-section white below-navbar">
         
-        <div class="container below-navbar">
+        <div style="margin-top: 66px;" class="content">
             <div class="grid">
                 <div class="col-6 tablet-12 text-center">
                     <img style="position: relative; max-width: 500px; width: 95%; margin: auto;" 
                     src="laptop.gif" alt="">
-                    <!-- <img style="position: relative; max-width: 450px; width: 95%; margin: auto;" 
-                    src="resized.gif" alt=""> -->
                 </div>
                 <div class="col-6 tablet-12 vertical-center">
                     <div>
@@ -319,9 +333,9 @@
         </div>
     </div>
 
-    <div id="services" class="site-section white">
+    <div id="services" class="site-section white" style="padding-bottom: 0;">
         
-        <div class="container below-navbar">
+        <div style="margin-top: 66px;" class="content">
             <div class="grid">
                 <div class="col-6 tablet-12 text-center">
                     <img style="position: relative; max-width: 700px; width: 100%; margin: auto;" 
@@ -354,26 +368,33 @@
                         </ul>
                     </div>
                 </div>
-                <div class="col-12">
-                    <br>
-                    <div class="text-center">
-                        <p>
-                            Contact me if you want we to work together: 
-                        </p>
-                        <div>
-                            <a class="btn primary small inverted" href="mailto:isra.frontend@gmail.com"><i class="far fa-paper-plane"></i> Send me an email</a>
-                            <a class="btn secondary small inverted" target="_blank" href="https://www.linkedin.com/in/isradeleon/"><i class="fab fa-linkedin"></i> Linkedin</a>
-                        </div>
-                    </div>
-                    <br>
+            </div>
+            
+        </div>
+        
+        <div style="background-color: #ececec;" class="col-12">
+            <br>
+            <div class="text-center">
+                <p>
+                    Let's work together
+                </p>
+                <div>
+                    <a class="btn primary small inverted" href="mailto:isra.frontend@gmail.com"><i class="far fa-paper-plane"></i> Send me an email</a>
+                    <a class="btn secondary small inverted" target="_blank" href="https://www.linkedin.com/in/isradeleon/"><i class="fab fa-linkedin"></i> Linkedin</a>
+                </div>
+                <div class="flex items-center justify-center">
+                    <i style="margin-right: 5px;" class="text-size-5 fab fa-whatsapp text-success"></i> 
+                    <span>
+                        Whatsapp: +52 8713091112
+                    </span>
                 </div>
             </div>
-
+            <br><br>
         </div>
 
     </div>
-
-    <footer style="position: relative; background-color: white;">
+    
+    <footer style="position: relative; background-color: transparent;">
         <div class="container text-size-xs">
             <p>Copyright © 2019 Isra de Leon | Built with <a target="_blank" href="https://coralinecss.com">Coraline</a></p>
             <p>Gif animation credits: <a target="_blank" href="https://dribbble.com/oshsam">Samuel Osh</a> & <a href="https://dribbble.com/andrewsereda">Andrew Sereda</a></p>
