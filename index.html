@@ -64,7 +64,7 @@
             background-color: #212121;
         }
         .left-bar{
-            border-left: 5px solid #616161; 
+            border-left: 2px solid lightgray; 
         }
     </style>
 </head>
@@ -85,11 +85,14 @@
         <!-- This content will be responsive on mobile and tablet -->
         <div class="navbar-content">
             <div class="navbar-end">
-                <a class="link text-main" data-section="portfolio">
-                    Portfolio
+                <a class="link text-main" data-section="experience">
+                    Work experience
                 </a>
                 <a class="link text-main" data-section="technologies">
                     Software skills
+                </a>
+                <a class="link text-main" data-section="portfolio">
+                    My projects
                 </a>
                 <a class="link text-main" data-section="contact">
                     Contact
@@ -105,6 +108,7 @@
             top: 0; bottom: 0; right: 0; left: 0;
             background-position: center;
             background-size: cover;
+            background-attachment: fixed;
             background-image: url(https://images.pexels.com/photos/943096/pexels-photo-943096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940);"></div>
         
         <div style="position: absolute;
@@ -170,11 +174,8 @@
                     
                     <div class="text-size-s">
                         <p class="below-title">
-                            Hi! I'm a software developer. I've been working as a fullstack dev since 2017.
+                            Hi! I'm a software developer. I've been working in this field since 2017.
                         </p>
-                        <!-- <p>
-                            I love what I do, and I always put all of my effort to get the best work done!
-                        </p> -->
                     </div>
                     
                     <p class="text-size-5 text-main-light">
@@ -197,12 +198,271 @@
 
     </div>
 
+    <div id="experience" class="site-section white">
+
+        <div class="content below-navbar">
+            
+            <h1 class="text-center">Experience</h1>
+            <p class="below-title text-center">My work experience since 2017.</p>
+
+            <!-- Lumston -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left"></div>
+                    <div class="col-6">
+                        <div data-aos="fade-left" class="timeline-item">
+                            <div class="flex items-center">
+                                <div
+                                    class="circular-img timeline-logo"
+                                    style="
+                                    background-image: url(ls_logo.png); 
+                                    background-size: cover;
+                                    background-position: center center;"></div>
+                                <div>
+                                    <span class="timeline-title">
+                                        Android developer
+                                    </span><br>
+                                    <small>at Lumston</small><br>
+                                    <small class="text-main">October 2020 - Present</small>
+                                </div>
+                            </div>
+                            <span class="timeline-description"> 
+                                Android apps development (Kotlin - MVVM design pattern).<br> 
+                                Android architecture components.<br>
+                                Third party libraries (Room, Retrofit, Kodein).    
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TS4 -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left">
+                        <div data-aos="fade-right" class="timeline-item">
+                            <div class="flex items-center justify-end">
+                                <div>
+                                    <span class="timeline-title">
+                                        Android developer
+                                    </span><br>
+                                    <small>at TS4 Strategy</small><br>
+                                    <small class="text-main">May 2020 - October 2020</small>
+                                </div>
+                                <div
+                                    class="circular-img timeline-logo"
+                                    style="
+                                    background-image: url(ts4_logo.png); 
+                                    background-size: cover;
+                                    background-position: center center;"></div>
+                            </div>
+                            <span class="timeline-description">
+                                Android apps development (JAVA).<br>
+                                MVP design pattern implementation.<br>
+                                Third party libraries (Maps, Geolocation).
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lumston -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left"></div>
+                    <div class="col-6">
+                        <div data-aos="fade-left" class="timeline-item">
+                            <div class="flex items-center">
+                                <div
+                                    class="circular-img timeline-logo"
+                                    style="
+                                    background-image: url(ls_logo.png); 
+                                    background-size: cover;
+                                    background-position: center center;"></div>
+                                <div>
+                                    <span class="timeline-title">
+                                        Android developer
+                                    </span><br>
+                                    <small>at Lumston</small><br>
+                                    <small class="text-main">October 2019 - January 2020</small>
+                                </div>
+                            </div>
+                            <span class="timeline-description">
+                                Android apps development (Kotlin - MVVM design pattern).<br> 
+                                Android architecture components.<br>
+                                Third party libraries (Room, Retrofit, Kodein).
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ICOMM -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left">
+                        <div data-aos="fade-right" class="timeline-item">
+                            <div class="flex items-center justify-end">
+                                <div>
+                                    <span class="timeline-title">
+                                        Fullstack developer
+                                    </span><br>
+                                    <small>at IC Chat</small><br>
+                                    <small class="text-main">March 2018 - October 2019</small>
+                                </div>
+                                <div
+                                    class="circular-img timeline-logo"
+                                    style="
+                                    background-image: url(icomm_logo.jpeg); 
+                                    background-size: cover;
+                                    background-position: center center;"></div>
+                            </div>
+                            <span class="timeline-description">
+                                Android apps development (JAVA - MVP design pattern).<br>
+                                Web design (HTML, CSS, JS & frameworks).<br>
+                                Rest API services development (JSON format).<br>
+                                Backend development (PHP - MVC with Laravel).
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solidusystems -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left"></div>
+                    <div class="col-6">
+                        <div data-aos="fade-left" class="timeline-item">
+                            <div class="flex items-center">
+                                <div
+                                    class="circular-img timeline-logo"
+                                    style="
+                                    background-image: url(solidu_logo.png); 
+                                    background-size: cover;
+                                    background-position: center center;"></div>
+                                <div>
+                                    <span class="timeline-title">
+                                        Fullstack developer
+                                    </span><br>
+                                    <small>at Solidusystems</small><br>
+                                    <small class="text-main">May 2017 - March 2018</small>
+                                </div>
+                            </div>
+                            <span class="timeline-description">
+                                Android apps development (JAVA).<br>
+                                Web design (HTML, CSS, JS & frameworks).<br>
+                                Backend development (NodeJS - MVC with AdonisJS).<br>
+                                PostgreSQL and MySQL database administration.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    
+    <br><br>
+
+    <div id="technologies" class="site-section white below-navbar" style="padding-bottom: 50px;">
+
+        <div style="position: absolute;
+            top: 0; bottom: 0; right: 0; left: 0;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-image: url(https://images.pexels.com/photos/956999/milky-way-starry-sky-night-sky-star-956999.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940);"></div>
+
+        <div style="position: absolute;
+            top: 0; bottom: 0; right: 0; left: 0;
+            background: black; opacity: 0.7;"></div>
+
+        <div class="content technologies text-white">
+            <div class="grid">
+                <div class="col-12">
+                    <h1 style="text-align: center;">Software skills</h1>
+                    <p class="below-title text-center">Tools, systems & languages that I've worked with.</p>
+                </div>
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 21px">
+                        <h6>Frontend</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-html5-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="110" class="colored devicon-css3-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-javascript-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-jquery-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="140" class="colored devicon-bootstrap-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="150" class="colored devicon-sass-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="160" class="colored devicon-typescript-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="170" class="colored devicon-angularjs-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="180" class="colored devicon-vuejs-plain-wordmark"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h6>Backend</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-laravel-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="110" class="colored devicon-codeigniter-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-nodejs-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-mysql-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="140" class="colored devicon-postgresql-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="150" class="colored devicon-mongodb-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="160" class="colored devicon-debian-plain-wordmark"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h6>Mobile</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-kotlin-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-java-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-react-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="110" class="colored devicon-android-plain-wordmark"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h6>Git</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-git-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="110" class="colored devicon-github-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-gitlab-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-bitbucket-plain-wordmark"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </div>
+    </div>
+
     <div id="portfolio" class="site-section white">
 
         <div class="content below-navbar">
             
-            <h1 class="text-center">Portfolio</h1>
-            <p class="below-title text-center">Recent personal and open source projects.</p>
+            <h1 class="text-center">My projects</h1>
+            <p class="below-title text-center">Some of my open source projects.</p>
 
             <div class="grid portfolio-item">
                 <div class="col-6 text-center">
@@ -219,7 +479,7 @@
                         </p>
     
                         <div>
-                            <small class="text-main">Built with:</small>
+                            <small class="text-main">Technologies:</small>
                         </div>
                         <br>
     
@@ -245,7 +505,7 @@
                         </p>
     
                         <div>
-                            <small class="text-main">Built with:</small>
+                            <small class="text-main">Technologies:</small>
                         </div>
                         <br>
     
@@ -281,7 +541,7 @@
                         </p>
     
                         <div>
-                            <small class="text-main">Built with:</small>
+                            <small class="text-main">Technologies:</small>
                         </div>
                         <br>
     
@@ -405,261 +665,11 @@
         </div> -->
     </div>
 
-    <br><br>
-
-    <div id="experience" class="site-section white">
-
-        <div class="content below-navbar">
-            
-            <h1 class="text-center">Experience</h1>
-            <p class="below-title text-center">Recent personal and open source projects.</p>
-
-            <!-- Lumston -->
-            <div class="timeline-container">
-                <span class="timeline"></span>
-                <span class="timeline-dot"></span>
-                <div class="grid">
-                    <div class="col-6 timeline-left"></div>
-                    <div class="col-6">
-                        <div class="timeline-item">
-                            <div class="flex items-center">
-                                <div
-                                    class="circular-img timeline-logo"
-                                    style="
-                                    background-image: url(ls_logo.png); 
-                                    background-size: cover;
-                                    background-position: center center;"></div>
-                                <div>
-                                    <span class="timeline-title">
-                                        Android developer
-                                    </span><br>
-                                    <small>at Lumston</small><br>
-                                    <small class="text-main">October 2020 - Present</small>
-                                </div>
-                            </div>
-                            <span class="timeline-description"> 
-                                Android apps development (Kotlin - MVVM design pattern).<br> 
-                                Android architecture components.<br>
-                                Third party libraries (Room, Retrofit, Kodein).    
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- TS4 -->
-            <div class="timeline-container">
-                <span class="timeline"></span>
-                <span class="timeline-dot"></span>
-                <div class="grid">
-                    <div class="col-6 timeline-left">
-                        <div class="timeline-item">
-                            <div class="flex items-center justify-end">
-                                <div>
-                                    <span class="timeline-title">
-                                        Android developer
-                                    </span><br>
-                                    <small>at TS4 Strategy</small><br>
-                                    <small class="text-main">May 2020 - October 2020</small>
-                                </div>
-                                <div
-                                    class="circular-img timeline-logo"
-                                    style="
-                                    background-image: url(ts4_logo.png); 
-                                    background-size: cover;
-                                    background-position: center center;"></div>
-                            </div>
-                            <span class="timeline-description">
-                                Android apps development (JAVA).<br>
-                                MVP design pattern implementation.<br>
-                                Third party libraries (Maps, Geolocation).
-                            </span>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Lumston -->
-            <div class="timeline-container">
-                <span class="timeline"></span>
-                <span class="timeline-dot"></span>
-                <div class="grid">
-                    <div class="col-6 timeline-left"></div>
-                    <div class="col-6">
-                        <div class="timeline-item">
-                            <div class="flex items-center">
-                                <div
-                                    class="circular-img timeline-logo"
-                                    style="
-                                    background-image: url(ls_logo.png); 
-                                    background-size: cover;
-                                    background-position: center center;"></div>
-                                <div>
-                                    <span class="timeline-title">
-                                        Android developer
-                                    </span><br>
-                                    <small>at Lumston</small><br>
-                                    <small class="text-main">October 2019 - January 2020</small>
-                                </div>
-                            </div>
-                            <span class="timeline-description">
-                                Android apps development (Kotlin - MVVM design pattern).<br> 
-                                Android architecture components.<br>
-                                Third party libraries (Room, Retrofit, Kodein).
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ICOMM -->
-            <div class="timeline-container">
-                <span class="timeline"></span>
-                <span class="timeline-dot"></span>
-                <div class="grid">
-                    <div class="col-6 timeline-left">
-                        <div class="timeline-item">
-                            <div class="flex items-center justify-end">
-                                <div>
-                                    <span class="timeline-title">
-                                        Fullstack developer
-                                    </span><br>
-                                    <small>at IC Chat</small><br>
-                                    <small class="text-main">March 2018 - October 2019</small>
-                                </div>
-                                <div
-                                    class="circular-img timeline-logo"
-                                    style="
-                                    background-image: url(icomm_logo.jpeg); 
-                                    background-size: cover;
-                                    background-position: center center;"></div>
-                            </div>
-                            <span class="timeline-description">
-                                Android apps development (JAVA - MVP design pattern).<br>
-                                Web design (HTML, CSS, JS & frameworks).<br>
-                                Rest API services development (JSON format).<br>
-                                Backend development (PHP - MVC with Laravel).
-                            </span>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Solidusystems -->
-            <div class="timeline-container">
-                <span class="timeline"></span>
-                <span class="timeline-dot"></span>
-                <div class="grid">
-                    <div class="col-6 timeline-left"></div>
-                    <div class="col-6">
-                        <div class="timeline-item">
-                            <div class="flex items-center">
-                                <div
-                                    class="circular-img timeline-logo"
-                                    style="
-                                    background-image: url(solidu_logo.png); 
-                                    background-size: cover;
-                                    background-position: center center;"></div>
-                                <div>
-                                    <span class="timeline-title">
-                                        Fullstack developer
-                                    </span><br>
-                                    <small>at Solidusystems</small><br>
-                                    <small class="text-main">May 2017 - March 2018</small>
-                                </div>
-                            </div>
-                            <span class="timeline-description">
-                                Android apps development (JAVA).<br>
-                                Web design (HTML, CSS, JS & frameworks).<br>
-                                Backend development (NodeJS - MVC with AdonisJS).<br>
-                                PostgreSQL and MySQL database administration.
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-    <br><br>
-
-    <div id="technologies" class="site-section below-navbar background-skills" style="padding-bottom: 50px;">
-    
-        <div class="content technologies text-white">
-            <div class="grid">
-                <div class="col-12">
-                    <h1 style="margin-bottom: 0; text-align: center;">Software skills</h1>
-                    <br>
-                </div>
-                <div class="col-6">
-                    <div class="left-bar" style="padding-left: 21px">
-                        <h6>Frontend</h6>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <i data-aos="fade-up" data-aos-delay="100" class="devicon-html5-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="110" class="devicon-css3-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="120" class="devicon-javascript-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="130" class="devicon-jquery-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="140" class="devicon-bootstrap-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="150" class="devicon-sass-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="160" class="devicon-typescript-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="170" class="devicon-angularjs-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="180" class="devicon-vuejs-plain-wordmark"></i>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6">
-                    <div class="left-bar" style="padding-left: 20px">
-                        <h6>Backend</h6>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <i data-aos="fade-up" data-aos-delay="100" class="devicon-laravel-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="110" class="devicon-codeigniter-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="120" class="devicon-nodejs-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="130" class="devicon-mysql-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="140" class="devicon-postgresql-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="150" class="devicon-mongodb-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="160" class="devicon-debian-plain-wordmark"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6">
-                    <div class="left-bar" style="padding-left: 20px">
-                        <h6>Mobile</h6>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <i data-aos="fade-up" data-aos-delay="120" class="devicon-kotlin-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="120" class="devicon-java-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="100" class="devicon-react-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="110" class="devicon-android-plain-wordmark"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6">
-                    <div class="left-bar" style="padding-left: 20px">
-                        <h6>Git</h6>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <i data-aos="fade-up" data-aos-delay="100" class="devicon-git-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="110" class="devicon-github-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="120" class="devicon-gitlab-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="130" class="devicon-bitbucket-plain-wordmark"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>    
-        </div>
-    </div>
-
     <div id="contact" class="site-section white">
         <div class="content text-center">
             <div data-aos="fade-in" data-aos-anchor-placement="top-center">
                 <h1 style="margin: 0;">Get in touch</h1>
-                <p>Contact me through social media:</p>
+                <p style="margin-top: 5px;">Contact me through social media!</p>
                 <div class="text-size-5 text-main">
                     <a class="hoverable" target="_blank" href="https://www.instagram.com/isradeleon_/">
                         <i class="fab fa-instagram"></i>
