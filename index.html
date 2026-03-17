@@ -17,56 +17,10 @@
     
     <link rel="stylesheet" href="css/portfolio.css">
     <link rel="stylesheet" href="css/timeline.css">
+    <link rel="stylesheet" href="css/profile-img.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <link href="https://fonts.googleapis.com/css?family=Questrial&display=swap" rel="stylesheet"> 
-    <style>
-        body{
-            font-family: 'Questrial', sans-serif;
-        }
-        *[class*='devicon']{
-            font-size: 1.5rem;
-            margin: 1rem 0.2rem;
-            line-height: 1.3rem;
-        }
-        .portfolio-item{
-            align-items: center;
-            margin: 30px 0;
-        }
-        .portfolio-item img{
-            border: 1px solid rgb(228, 228, 228);
-            box-shadow: 1px 3px 7px rgba(78, 78, 78, 0.3);
-        }
-        /* Navbar */
-        .navbar{
-            /* border: 1px solid #fafafa;  */
-           /*  border: transparent; */
-            /* background-color: rgba(255, 255, 255, 0.95); */
-            background-color: white;
-        }
-        @media (min-width: 1100px) {
-            .navbar{
-                padding-left: 140px;
-                padding-right: 140px;
-            }
-        }
-        .text-white,.text-white *{
-            color: #f0f0f0;
-        }
-
-        .text-main,.text-main *{
-            color: #E64A19;
-        }
-        .text-main-light,.text-main-light *{
-            color: #90A4AE;
-        }
-        .background-skills{
-            background-color: #212121;
-        }
-        .left-bar{
-            border-left: 2px solid lightgray; 
-        }
-    </style>
 </head>
 <body>
     <!-- <div style="position: fixed; top: 0; bottom: 0; right: 0; left: 0;" id="particles-js"></div> -->
@@ -103,6 +57,7 @@
     
     </nav>
 
+    <!-- MAIN HOME SECTION -->
     <div id="home" class="site-section white">
         
         <div style="position: absolute;
@@ -119,53 +74,13 @@
             <div class="text-white" style="align-items: center;">
                 <div data-aos="fade-right" style="text-align: center;">
 
-                    <div style="width: 160px; height: 160px; 
-                    position: absolute;
-                    left:0; 
-                    bottom: 0;
-                    right:-7px;
-                    top: -7px;
-                    z-index: -1;
-                    border-radius: 100%;
-                    margin-left:auto; margin-right:auto;
-                    opacity: 0.5;
-                    background-color: #BF360C;"></div>
+                    <div class="circle-1"></div>
 
-                    <div style="width: 160px; height: 160px; 
-                    position: absolute;
-                    left:-7px; 
-                    bottom: 0;
-                    right: 0px;
-                    top: -3px;
-                    z-index: -1;
-                    border-radius: 100%;
-                    margin-left:auto; margin-right:auto;
-                    opacity: 0.5;
-                    background-color: #FF5722;"></div>
+                    <div class="circle-2"></div>
 
-                    <div style="width: 160px; height: 160px; 
-                    position: absolute;
-                    left: -9px; 
-                    bottom: 0;
-                    right: 0px;
-                    top: -9px;
-                    z-index: -1;
-                    border-radius: 100%;
-                    margin-left:auto; margin-right:auto;
-                    opacity: 0.5;
-                    background-color: #E64A19;"></div>
+                    <div class="circle-3"></div>
 
-                    <div
-                    class="circular-img profile"
-                    style="
-                    box-shadow: 1px 3px 7px rgba(78, 78, 78, .5);
-                    border-radius: 100%; width: 140px; height: 140px;
-                    background-image: url(pichome.jpg); 
-                    opacity: 0.95;
-                    margin-top: 7px;
-                    margin-right: 7px;
-                    background-position: center center;">
-                    </div>
+                    <div class="circular-img profile" id="profile-img" style="background-image: url(pichome.jpg);"></div>
                 
                 </div>
                 <div class="text-center" data-aos="fade-up" data-aos-delay="150" style="padding: 20px;">
@@ -198,6 +113,7 @@
 
     </div>
 
+    <!-- WORK EXPERIENCE SECTION -->
     <div id="experience" class="site-section white">
 
         <div class="content below-navbar">
@@ -380,6 +296,7 @@
     
     <br><br>
 
+    <!-- TECH STACK SECTION -->
     <div id="technologies" class="site-section white below-navbar" style="padding-bottom: 50px;">
 
         <div style="position: absolute;
@@ -460,6 +377,7 @@
         </div>
     </div>
 
+    <!-- PORTFOLIO SECTION -->
     <div id="portfolio" class="site-section white">
 
         <div class="content below-navbar">
@@ -559,115 +477,9 @@
             </div>
 
         </div>
-
-        <div class="content" style="padding-right: 10px; padding-left: 10px; margin-top: 66px;">
-            <div class="grid">
-                <div class="col-12">
-                    <h1>Portfolio</h1>
-                    <p class="below-title">Here are some of my personal and open source projects.</p>
-                </div>
-                <div class="col-4 tablet-6">
-                    <a target="_blank" href="https://coralinecss.com">
-                        <div class="card">
-                            <div 
-                            style="width: 100%; 
-                            padding-bottom: 70%;
-                            background-repeat: no-repeat;
-                            background-size: contain;
-                            background-position: center; 
-                            background-image: url(https://coralinecss.com/banner.png)"></div>
-                            <div class="card-content text-left">
-                                <strong class="">
-                                    Coraline framework
-                                </strong>
-                            </div>
-                            <div class="user-actions left">
-                                <i class="devicon-sass-plain colored"></i>
-                                <i class="devicon-css3-plain colored"></i>
-                                <i class="devicon-javascript-plain colored"></i>
-                                <i class="devicon-github-plain colored"></i>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="col-4 tablet-6">
-                    <a target="_blank" href="flexboxlayout.html">
-                        <div class="card">
-                            <div 
-                            style="width: 100%; 
-                            padding-bottom: 70%;
-                            background-repeat: no-repeat;
-                            background-size: cover;
-                            background-position: center; 
-                            background-image: url(flexbanner.png)"></div>
-                            <div class="card-content text-left">
-                                <strong class="">
-                                    Flexbox Layout
-                                </strong>
-                            </div>
-                            <div class="user-actions left">
-                                <i class="devicon-css3-plain colored"></i>
-                                <i class="devicon-html5-plain colored"></i>
-                                <i class="devicon-github-plain colored"></i>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="col-4 tablet-6">
-                    <a target="_blank" href="github-portfolio.html">
-                        <div class="card">
-                            <div 
-                            style="width: 100%; 
-                            padding-bottom: 70%;
-                            background-repeat: no-repeat;
-                            background-size: cover;
-                            background-position: center; 
-                            background-image: url(github-portfolio.png)"></div>
-                            <div class="card-content text-left">
-                                <strong class="">
-                                    Github portfolio generator
-                                </strong>
-                            </div>
-                            <div class="user-actions left">
-                                <i class="devicon-vuejs-plain colored"></i>
-                                <i class="devicon-javascript-plain colored"></i>
-                                <i class="devicon-css3-plain colored"></i>
-                                <i class="devicon-github-plain colored"></i>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="col-4 tablet-6">
-                    <a target="_blank" href="https://github.com/isradeleon/Notify-Android">
-                        <div class="card">
-                            <div 
-                            style="width: 100%; 
-                            padding-bottom: 70%;
-                            background-repeat: no-repeat;
-                            background-size: cover;
-                            background-position: center; 
-                            background-image: url(notify-android.png)"></div>
-                            <div class="card-content text-left">
-                                <strong class="">
-                                    Notify-Android library
-                                </strong>
-                            </div>
-                            <div class="user-actions left">
-                                <i class="devicon-android-plain colored"></i>
-                                <i class="devicon-java-plain colored"></i>
-                                <i class="devicon-gradle-plain colored"></i>
-                                <i class="devicon-github-plain colored"></i>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
     </div>
 
+    <!-- CONTACT SECTION -->
     <div id="contact" class="site-section white">
         <div class="content text-center">
             <div data-aos="fade-in" data-aos-anchor-placement="top-center">
@@ -691,6 +503,7 @@
         </div>
     </div>
     
+    <!-- FOOTER -->
     <footer style="position: relative;">
         <div class="container">
             <p class="text-size-xs">Copyright © 2021 Isra de Leon</p>
