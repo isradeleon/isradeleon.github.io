@@ -15,8 +15,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.8.2/devicon.min.css">
     <link href="https://cdn.statically.io/gh/isradeleon/flexboxlayout/1.0.0/production/flexboxlayout.min.css" rel="stylesheet">
     
-    <link rel="stylesheet" href="portfolio1.css">
-    <link rel="stylesheet" href="timeline.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/timeline.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <link href="https://fonts.googleapis.com/css?family=Questrial&display=swap" rel="stylesheet"> 
@@ -560,7 +560,7 @@
 
         </div>
 
-        <!-- <div class="content" style="padding-right: 10px; padding-left: 10px; margin-top: 66px;">
+        <div class="content" style="padding-right: 10px; padding-left: 10px; margin-top: 66px;">
             <div class="grid">
                 <div class="col-12">
                     <h1>Portfolio</h1>
@@ -665,7 +665,7 @@
                     </a>
                 </div>
             </div>
-        </div> -->
+        </div>
     </div>
 
     <div id="contact" class="site-section white">
@@ -697,40 +697,11 @@
         </div>
     </footer>
 
-    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
-    <script>
-        var developer = document.getElementById('developer');
-
-        var typewriter = new Typewriter(developer, {
-            loop: true
-        });
-
-        typewriter
-            .typeString('Mobile apps developer')
-            .pauseFor(2000)
-            .deleteAll()
-            .typeString('Web designer')
-            .pauseFor(2000)
-            .deleteAll()
-            .typeString('Fullstack developer')
-            .pauseFor(2000)
-            .start();
-    </script>
-
     <!-- jQuery -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script>
-        function scrollTo(section){
-            $('#menu-trigger').prop('checked',false)
-            $('html,body').animate({scrollTop: $("#"+section).offset().top},'slow')
-        }
-
-        $(function(){
-            $("nav .link").click(function() {
-                scrollTo($(this).data('section'))
-            })
-        })
-    </script>
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <script src="js/typewriter.js"></script>
+    <script src="js/scroll-behavior.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init();
