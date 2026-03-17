@@ -100,9 +100,11 @@ body{
 .text-white,.text-white *{
     color: #f0f0f0;
 }
-
+.text-android {
+    color: #3DDC84;
+}
 .text-main,.text-main *{
-    color: #E64A19;
+    color: #0277BD;
 }
 .text-main-light,.text-main-light *{
     color: #90A4AE;
@@ -112,4 +114,8 @@ body{
 }
 .left-bar{
     border-left: 2px solid lightgray; 
+}
+
+.tech-stack {
+    margin: 5px;
 }

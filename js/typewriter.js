@@ -5,12 +5,12 @@ var typewriter = new Typewriter(developer, {
 });
 
 typewriter
-    .typeString('Mobile apps developer')
+    .typeString('Mobile Apps Developer')
     .pauseFor(2000)
     .deleteAll()
-    .typeString('Web designer')
+    .typeString('Software Engineer')
     .pauseFor(2000)
     .deleteAll()
-    .typeString('Fullstack developer')
+    .typeString('AI Coding Enthusiast')
     .pauseFor(2000)
     .start();

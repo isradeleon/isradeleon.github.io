@@ -12,7 +12,7 @@
 
     <link rel="stylesheet" href="https://cdn.statically.io/gh/isradeleon/coraline/0.6.1/coraline-v0.6.1/coraline.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.8.2/devicon.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css">
     <link href="https://cdn.statically.io/gh/isradeleon/flexboxlayout/1.0.0/production/flexboxlayout.min.css" rel="stylesheet">
     
     <link rel="stylesheet" href="css/portfolio.css">
@@ -28,7 +28,7 @@
     <nav class="navbar fixed">
 
         <!-- This link will stay here on mobile and tablet -->
-        <a class="link" data-section="home">isradeleon</a>
+        <a class="link" data-section="home">Software Engineer</a>
     
         <!-- CSS animated menu icon -->
         <input class="menu-toggle" type="checkbox" id="menu-trigger">
@@ -39,11 +39,11 @@
         <!-- This content will be responsive on mobile and tablet -->
         <div class="navbar-content">
             <div class="navbar-end">
+                <a class="link text-main" data-section="technologies">
+                    Tech stack/skills
+                </a>
                 <a class="link text-main" data-section="experience">
                     Work experience
-                </a>
-                <a class="link text-main" data-section="technologies">
-                    Software skills
                 </a>
                 <a class="link text-main" data-section="portfolio">
                     My projects
@@ -64,53 +64,155 @@
             top: 0; bottom: 0; right: 0; left: 0;
             background-position: center;
             background-size: cover;
+            background-attachment: fixed;
             background-image: url(https://images.pexels.com/photos/943096/pexels-photo-943096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940);"></div>
         
         <div style="position: absolute;
             top: 0; bottom: 0; right: 0; left: 0;
-            background: black; opacity: 0.6;"></div>
+            background: #101010; opacity: 0.5;"></div>
         
         <div class="content below-navbar">
             <div class="text-white" style="align-items: center;">
                 <div data-aos="fade-right" style="text-align: center;">
 
-                    <div class="circle-1"></div>
+                    <!-- <div class="circle-1"></div>
 
                     <div class="circle-2"></div>
 
-                    <div class="circle-3"></div>
+                    <div class="circle-3"></div> -->
 
-                    <div class="circular-img profile" id="profile-img" style="background-image: url(pichome.jpg);"></div>
+                    <div class="circular-img profile" id="profile-img" style="background-image: url(img/picture.jpg); border: 3px white solid;"></div>
                 
                 </div>
                 <div class="text-center" data-aos="fade-up" data-aos-delay="150" style="padding: 20px;">
-                    <h1 style="margin-top: 0; margin-bottom: 0; font-size: 2.22rem;">Isra de Leon</h1>
+                    <h1 style="margin-top: 0; margin-bottom: 0; font-size: 2.22rem;">Israel Diaz de Leon</h1>
                     <p id="developer" style="margin-top: 5px; text-emphasis: 1rem;" class="below-title text-main"></p>
                     
                     <div class="text-size-s">
                         <p class="below-title">
-                            Hi! I'm a software developer. I've been working in this field since 2017.
+                            I’m a Software Engineer who loves his craft. Building software since 2017.
                         </p>
                     </div>
                     
                     <p class="text-size-5 text-main-light">
-                        <a class="hoverable" target="_blank" href="https://www.instagram.com/isradeleon_/">
-                            <i class="fab fa-instagram"></i>
-                        </a> • 
-                        <a class="hoverable" target="_blank" href="https://github.com/isradeleon">
-                            <i class="fab fa-github"></i>
-                        </a> • 
-                        <a class="hoverable" target="_blank" href="https://codepen.io/isradeleon">
-                            <i class="fab fa-codepen"></i>
-                        </a> • 
                         <a class="hoverable" target="_blank" href="https://www.linkedin.com/in/isradeleon/">
                             <i class="fab fa-linkedin"></i>
+                        </a>
+                        • 
+                        <a class="hoverable" target="_blank" href="https://github.com/isradeleon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        • 
+                        <a class="hoverable" target="_blank" href="mailto:isra.frontend@gmail.com">
+                            <i class="fab fa-google"></i>
                         </a>
                     </p>
                 </div>
             </div>
         </div>
 
+    </div>
+
+    <!-- TECH STACK SECTION -->
+    <div id="technologies" class="site-section white below-navbar" style="padding-bottom: 50px;">
+
+        <!-- <div style="position: absolute;
+            top: 0; bottom: 0; right: 0; left: 0;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-image: url(https://images.pexels.com/photos/956999/milky-way-starry-sky-night-sky-star-956999.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940);"></div>
+
+        <div style="position: absolute;
+            top: 0; bottom: 0; right: 0; left: 0;
+            background: black; opacity: 0.7;"></div> -->
+
+        <div class="content technologies">
+            <div class="grid">
+                <div class="col-12">
+                    <h1 style="text-align: center;">Tech stack/skills</h1>
+                    <p class="below-title text-center">Tools, systems & languages that I've worked with.</p>
+                </div>
+                
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h6>Mobile Apps Development</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <div data-aos="fade-up" data-aos-delay="110" class="flex column items-center tech-stack">
+                                <i class="colored devicon-android-plain"></i>
+                                Android
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="110" class="flex column items-center tech-stack">
+                                <i class="colored devicon-apple-plain"></i>
+                                iOS
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="110" class="flex column items-center tech-stack">
+                                <i class="colored devicon-kotlin-plain"></i>
+                                Kotlin
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="110" class="flex column items-center tech-stack">
+                                <i class="colored devicon-java-plain"></i>
+                                Java
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="110" class="flex column items-center tech-stack">
+                                <i class="colored devicon-swift-plain"></i>
+                                Swift
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="110" class="flex column items-center tech-stack">
+                                <i class="colored devicon-jetpackcompose-plain"></i>
+                                Jetpack libs
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="110" class="flex column items-center tech-stack">
+                                <i class="devicon-swift-plain"></i>
+                                Swift UI
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="110" class="flex column items-center tech-stack">
+                                <i  class="colored devicon-androidstudio-plain"></i>
+                                AndroidStudio
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 21px">
+                        <h6>Frontend</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-html5-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="110" class="colored devicon-css3-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-javascript-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-jquery-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="140" class="colored devicon-bootstrap-plain-wordmark"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h6>Backend</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-nodejs-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-npm-original-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-laravel-plain-wordmark"></i>
+                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-mysql-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="140" class="colored devicon-postgresql-plain"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h6>Git</h6>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i data-aos="fade-up" data-aos-delay="110" class="devicon-github-original"></i>
+                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-git-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-gitlab-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-bitbucket-plain"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </div>
     </div>
 
     <!-- WORK EXPERIENCE SECTION -->
@@ -295,87 +397,6 @@
     </div>
     
     <br><br>
-
-    <!-- TECH STACK SECTION -->
-    <div id="technologies" class="site-section white below-navbar" style="padding-bottom: 50px;">
-
-        <div style="position: absolute;
-            top: 0; bottom: 0; right: 0; left: 0;
-            background-position: center;
-            background-size: cover;
-            background-attachment: fixed;
-            background-image: url(https://images.pexels.com/photos/956999/milky-way-starry-sky-night-sky-star-956999.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940);"></div>
-
-        <div style="position: absolute;
-            top: 0; bottom: 0; right: 0; left: 0;
-            background: black; opacity: 0.7;"></div>
-
-        <div class="content technologies text-white">
-            <div class="grid">
-                <div class="col-12">
-                    <h1 style="text-align: center;">Software skills</h1>
-                    <p class="below-title text-center">Tools, systems & languages that I've worked with.</p>
-                </div>
-                <div class="col-6">
-                    <div class="left-bar" style="padding-left: 21px">
-                        <h6>Frontend</h6>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-html5-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="110" class="colored devicon-css3-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-javascript-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-jquery-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="140" class="colored devicon-bootstrap-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="150" class="colored devicon-sass-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="160" class="colored devicon-typescript-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="170" class="colored devicon-angularjs-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="180" class="colored devicon-vuejs-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="180" class="devicon-electron-original"></i>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6">
-                    <div class="left-bar" style="padding-left: 20px">
-                        <h6>Backend</h6>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-nodejs-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-npm-original-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-laravel-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="110" class="colored devicon-codeigniter-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="150" class="colored devicon-mongodb-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-mysql-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="140" class="colored devicon-postgresql-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="160" class="colored devicon-debian-plain-wordmark"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6">
-                    <div class="left-bar" style="padding-left: 20px">
-                        <h6>Mobile</h6>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-kotlin-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-java-plain-wordmark"></i>
-                            <i data-aos="fade-up" data-aos-delay="110" class="colored devicon-android-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-react-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-ionic-original"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6">
-                    <div class="left-bar" style="padding-left: 20px">
-                        <h6>Git</h6>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-git-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="110" class="devicon-github-original"></i>
-                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-gitlab-plain"></i>
-                            <i data-aos="fade-up" data-aos-delay="130" class="colored devicon-bitbucket-plain"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>    
-        </div>
-    </div>
 
     <!-- PORTFOLIO SECTION -->
     <div id="portfolio" class="site-section white">
