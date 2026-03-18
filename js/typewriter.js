@@ -6,14 +6,16 @@ var typewriter = new Typewriter(developer, {
 
 typewriter
 /*     .typeString('Mobile Apps Developer') */
-    .typeString('I’m a Software Engineer who loves his craft <3')
-    .pauseFor(2000)
+    .typeString("I'm a Software Engineer focused on Android apps development <3")
+    .pauseFor(2500)
     .deleteAll()
 /*     .typeString('Software Engineer') */
-    .typeString('Building software since 2017!')
-    .pauseFor(2000)
+
+    .typeString("I've also worked with Full Stack WEB technologies!")
+    .pauseFor(2500)
     .deleteAll()
 /*     .typeString('AI Coding Enthusiast') */
-    .typeString('AI Software Engineering Enthusiast')
-    .pauseFor(2000)
+
+    .typeString('Also an AI Software Engineering Enthusiast')
+    .pauseFor(2500)
     .start();
