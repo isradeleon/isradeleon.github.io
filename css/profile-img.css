@@ -43,8 +43,8 @@
 #profile-img {
     box-shadow: 1px 3px 7px rgba(78, 78, 78, .5);
     border-radius: 100%; width: 140px; height: 140px; 
-    opacity: 0.95;
+    opacity: 1;
     margin-top: 7px;
     margin-right: 7px;
-    background-position: center center;
+    background-position: center -30px;
 }
