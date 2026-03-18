@@ -2,12 +2,12 @@
 .timeline-container{
     position: relative;
 }
-.timeline-title{
+/* .timeline-title{
     font-size: 1.2em;
-}
-.timeline-description{
+} */
+/* .timeline-description{
     color: #37474F;
-}
+} */
 .timeline-logo{
     width: 90px;
     height: 90px;
@@ -17,7 +17,7 @@
     text-align: end;
 }
 .timeline-item{
-    margin: 33px 0px;
+    margin: 33px 10px;
 }
 /* mobile no timeline */
 @media (max-width: 767px){
@@ -32,7 +32,7 @@
         bottom: 0px;
         left: 0; right: 0;
         margin: auto;
-        background-color: #E64A19;
+        background-color: #0277BD;
         border-radius: 100px;
     }
     .timeline-dot{
@@ -41,7 +41,7 @@
         height: 14px;
         left: 0; right: 0;
         margin: 88px auto;
-        background-color: #E64A19;
+        background-color: #0277BD;
         border-radius: 100%;
     }
 }
