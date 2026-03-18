@@ -125,3 +125,9 @@ body{
 .bold {
     font-weight: bold;
 }
+
+.project-img {
+    border-radius: 10px;
+    max-width: 250px;
+    width: 100%;
+}
