@@ -37,14 +37,14 @@
         <!-- This content will be responsive on mobile and tablet -->
         <div class="navbar-content">
             <div class="navbar-end">
+                <a class="link text-main" data-section="portfolio">
+                    Portfolio
+                </a>
                 <a class="link text-main" data-section="technologies">
                     Tech Stack
                 </a>
                 <a class="link text-main" data-section="experience">
                     Experience
-                </a>
-                <a class="link text-main" data-section="portfolio">
-                    Projects
                 </a>
                 <a class="link text-main" data-section="contact">
                     Contact
@@ -112,10 +112,126 @@
 
     </div>
 
-    <!-- TECH STACK SECTION -->
-    <div id="technologies" class="site-section white below-navbar" style="padding-bottom: 50px;">
+    <!-- PORTFOLIO SECTION -->
+    <div id="portfolio" class="site-section white">
 
-        <!-- <div style="position: absolute;
+        <div class="content below-navbar">
+            
+            <h1 class="text-center bold">Portfolio</h1>
+            <p class="below-title text-center">Relevant projects & apps I've built or contributed to.</p>
+
+            <div class="grid portfolio-item">
+                <div class="col-6 text-center">
+                    <a target="_blank" href="https://play.google.com/store/apps/details?id=com.lumston.vblinq&hl=es_MX">
+                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/vblinq_chat.webp" alt="">
+                    </a>
+                </div>
+                <div class="col-6">
+                    <div data-aos="fade-up">
+                        <h2>VB Linq app for Viva Aerobus</h2>
+    
+                        <p class="text-size-s">
+                            This app was built with the clean architeture design pattern & MVVM in mind. We incorporated modern Jetpack components such as ViewModel, Lifecycle, Room database, Retrofit & Compose.
+                        </p>
+
+                        <p class="text-size-s">
+                            The main features of the app were to provide real time flight status tracking, a chat for the aircrew members & other business logic centered CRUD operations.
+                        </p>
+    
+                        <p>
+                            <small class="text-main">Technologies:</small>
+                        </p>
+    
+                        <div>
+                            <i class="devicon-android-plain colored"></i>
+                            <i class="devicon-kotlin-plain colored"></i>
+                            <i class="devicon-jetpackcompose-plain"></i>
+                            <i class="devicon-socketio-plain colored"></i>
+                            <i class="devicon-git-plain colored"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <br><br>
+
+            <div class="grid portfolio-item" style="flex-wrap: wrap-reverse;">
+                <div class="col-6">
+                    <div data-aos="fade-up">
+                        <h2>GAP (Grupo Aeroportuario del Pacífico) app</h2>
+    
+                        <p class="text-size-s">
+                            For the airport group GAP, we built an app with features such as paying for goods & services at the airport, tracking the status of your flight, Facebook API integration & VIP memberships management.
+                        </p>
+
+                        <p class="text-size-s">
+                            We implemented an MVC project structure architecture with Dependency Injection with KODEIN, Jetpack libraries such as Room & Retrofit, and a Single Activity + Fragments UI approach.
+                        </p>
+    
+                        <p>
+                            <small class="text-main">Technologies:</small>
+                        </p>
+    
+                        <div>
+                            <i class="devicon-android-plain colored"></i>
+                            <i class="devicon-kotlin-plain colored"></i>
+                            <i class="devicon-firebase-plain colored"></i>
+                            <i class="devicon-nodejs-plain colored"></i>
+                            <i class="devicon-git-plain colored"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 text-center">
+                    <a target="_blank" href="https://play.google.com/store/apps/details?id=mx.com.aeropuertosgap.mobile.gapapp&hl=es_MX">
+                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/gap.webp" alt="">
+                    </a>
+                </div>
+            </div>
+
+            <br><br>
+
+            <div class="grid portfolio-item">
+                <div class="col-6 text-center">
+                    <a target="_blank" href="https://play.google.com/store/apps/details?id=mx.app.baz.superapp&hl=es&gl=es">
+                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/bazsuperapp.webp" alt="">
+                    </a>
+                </div>
+                <div class="col-6">
+                    <div data-aos="fade-up">
+                        <h5>BAZ Superapp for Banco Azteca</h5>
+    
+                        <p class="text-size-s">
+                            While working at Wizeline, I contributed to this project with code refactoring & clean architecture implementation.
+                        </p>
+
+                        <p class="text-size-s">
+                            The original code base was built with Java & the old Android Views approach, so the client wanted the app to go througha code refactor to implement a better architectural patter, Jetpack Compose & the Kotlin programming language.
+                        </p>
+    
+                        <p>
+                            <small class="text-main">Technologies:</small>
+                        </p>
+    
+                        <div>
+                            <i class="devicon-android-plain colored"></i>
+                            <i class="devicon-kotlin-plain colored"></i>
+                            <i class="devicon-jetpackcompose-plain"></i>
+                            <i class="devicon-androidstudio-plain colored"></i>
+                            <i class="devicon-git-plain colored"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <br><br>
+
+    <!-- TECH STACK SECTION -->
+    <div id="technologies" class="site-section white below-navbar text-white" style="padding-bottom: 50px;">
+
+        <div style="position: absolute;
             top: 0; bottom: 0; right: 0; left: 0;
             background-position: center;
             background-size: cover;
@@ -124,7 +240,7 @@
 
         <div style="position: absolute;
             top: 0; bottom: 0; right: 0; left: 0;
-            background: black; opacity: 0.7;"></div> -->
+            background: black; opacity: 0.5;"></div>
 
         <div class="content technologies">
             <div class="grid">
@@ -133,13 +249,13 @@
                     <p class="below-title text-center">Technologies, systems & tools I'm proficient in.</p>
                 </div>
                 
-                <div class="col-12">
+                <div class="col-6">
                     <div class="left-bar" style="padding-left: 20px">
-                        <h5>Android development</h5>
+                        <h5>Android</h5>
                         <div style="padding: 0px;" class="flex wrap">
                             <div data-aos="fade-up" class="flex column items-center tech-stack">
                                 <i class="colored devicon-android-plain"></i>
-                                AndroidSDK
+                                Android
                             </div>
                             <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
                                 <i class="colored devicon-kotlin-plain"></i>
@@ -157,25 +273,73 @@
                                 <i class="colored devicon-androidstudio-plain"></i>
                                 MVVM
                             </div>
-                            <div data-aos="fade-up" data-aos-delay="250" class="flex column items-center tech-stack">
+                            <!-- <div data-aos="fade-up" data-aos-delay="250" class="flex column items-center tech-stack">
                                 <i class="devicon-androidstudio-plain"></i>
                                 Clean Arch
-                            </div>
+                            </div> -->
                             <div data-aos="fade-up" data-aos-delay="300" class="flex column items-center tech-stack">
                                 <i class="colored devicon-sqlite-plain"></i>
                                 Room
                             </div>
                             <div data-aos="fade-up" data-aos-delay="350" class="flex column items-center tech-stack">
-                                <i class="colored devicon-gradle-plain"></i>
+                                <i class="devicon-gradle-plain"></i>
                                 Gradle
-                            </div>
-                            <div data-aos="fade-up" data-aos-delay="400" class="flex column items-center tech-stack">
-                                <i class="colored devicon-socketio-plain"></i>
-                                SocketIO
                             </div>
                             <div data-aos="fade-up" data-aos-delay="450" class="flex column items-center tech-stack">
                                 <i class="colored devicon-firebase-plain"></i>
-                                FCM
+                                Firebase
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="400" class="flex column items-center tech-stack">
+                                <i class="devicon-socketio-plain"></i>
+                                SocketIO
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h5>iOS</h5>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="devicon-apple-plain"></i>
+                                Native iOS
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
+                                <i class="colored devicon-swift-plain"></i>
+                                Swift
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="100" class="flex column items-center tech-stack">
+                                <i class="colored devicon-xcode-plain"></i>
+                                UIKit
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="150" class="flex column items-center tech-stack">
+                                <i class="devicon-json-plain"></i>
+                                Networking
+                            </div>
+                            <!-- <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="devicon-swift-plain"></i>
+                                Swift UI
+                            </div> -->
+                            <!-- <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="colored devicon-realm-plain"></i>
+                                Realm
+                            </div> -->
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="devicon-xcode-plain"></i>
+                                Cocoa pods
+                            </div>
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="devicon-xcode-plain"></i>
+                                SPM
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="450" class="flex column items-center tech-stack">
+                                <i class="colored devicon-firebase-plain"></i>
+                                Firebase
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="400" class="flex column items-center tech-stack">
+                                <i class="devicon-socketio-plain"></i>
+                                SocketIO
                             </div>
                         </div>
                     </div>
@@ -190,7 +354,7 @@
                                 HTML
                             </div>
                             <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
-                                <i class="colored devicon-css3-plain-wordmark"></i>
+                                <i class="colored devicon-css3-plain"></i>
                                 CSS
                             </div>
                             <div data-aos="fade-up" data-aos-delay="100" class="flex column items-center tech-stack">
@@ -206,56 +370,16 @@
                                 PHP
                             </div>
                             <div data-aos="fade-up" data-aos-delay="250" class="flex column items-center tech-stack">
-                                <i class="colored devicon-mysql-plain"></i>
+                                <i class="devicon-mysql-plain"></i>
                                 MySQL
                             </div>
                             <div data-aos="fade-up" data-aos-delay="300" class="flex column items-center tech-stack">
-                                <i class="colored devicon-postgresql-plain"></i>
+                                <i class="devicon-postgresql-plain"></i>
                                 PostgreSQL
                             </div>
                         </div>
                     </div>
                 </div>
-                
-                <!-- <div class="col-6">
-                    <div class="left-bar" style="padding-left: 20px">
-                        <h5>iOS</h5>
-                        <div style="padding: 0px;" class="flex wrap">
-                            <div data-aos="fade-up" class="flex column items-center tech-stack">
-                                <i class="colored devicon-apple-plain"></i>
-                                Native iOS
-                            </div>
-                            <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
-                                <i class="colored devicon-swift-plain"></i>
-                                Swift
-                            </div>
-                            <div data-aos="fade-up" data-aos-delay="100" class="flex column items-center tech-stack">
-                                <i class="colored devicon-xcode-plain"></i>
-                                Storyboard
-                            </div>
-                            <div data-aos="fade-up" data-aos-delay="150" class="flex column items-center tech-stack">
-                                <i class="devicon-json-plain"></i>
-                                Networking
-                            </div>
-                            <div data-aos="fade-up" data-aos-delay="150" class="flex column items-center tech-stack">
-                                <i class="devicon-xcode-plain"></i>
-                                UIKit
-                            </div>
-                            <div data-aos="fade-up" class="flex column items-center tech-stack">
-                                <i class="devicon-swift-plain"></i>
-                                Swift UI
-                            </div>
-                            <div data-aos="fade-up" class="flex column items-center tech-stack">
-                                <i class="colored devicon-realm-plain"></i>
-                                Realm
-                            </div>
-                            <div data-aos="fade-up" class="flex column items-center tech-stack">
-                                <i class="devicon-xcode-plain"></i>
-                                MVC
-                            </div>
-                        </div>
-                    </div>
-                </div> -->
 
                 <div class="col-6">
                     <div class="left-bar" style="padding-left: 20px">
@@ -266,7 +390,7 @@
                                 Git
                             </div>
                             <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
-                                <i class="colored devicon-github-plain"></i>
+                                <i class="devicon-github-plain"></i>
                                 Github
                             </div>
                             <div data-aos="fade-up" data-aos-delay="100" class="flex column items-center tech-stack">
@@ -499,120 +623,6 @@
     </div>
     
     <br><br>
-
-    <!-- PORTFOLIO SECTION -->
-    <div id="portfolio" class="site-section white">
-
-        <div class="content below-navbar">
-            
-            <h1 class="text-center bold">Projects</h1>
-            <p class="below-title text-center">Some relevant projects & apps I've built | contributed to.</p>
-
-            <div class="grid portfolio-item">
-                <div class="col-6 text-center">
-                    <a target="_blank" href="https://play.google.com/store/apps/details?id=com.lumston.vblinq&hl=es_MX">
-                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/vblinq_chat.webp" alt="">
-                    </a>
-                </div>
-                <div class="col-6">
-                    <div data-aos="fade-up">
-                        <h2>VB Linq app for Viva Aerobus</h2>
-    
-                        <p class="text-size-s">
-                            This app was built with the clean architeture design pattern & MVVM in mind. We incorporated modern Jetpack components such as ViewModel, Lifecycle, Room database, Retrofit & Compose.
-                        </p>
-
-                        <p class="text-size-s">
-                            The main features of the app were to provide real time flight status tracking, a chat for the aircrew members & other business logic centered CRUD operations.
-                        </p>
-    
-                        <p>
-                            <small class="text-main">Technologies:</small>
-                        </p>
-    
-                        <div>
-                            <i class="devicon-android-plain colored"></i>
-                            <i class="devicon-kotlin-plain colored"></i>
-                            <i class="devicon-jetpackcompose-plain"></i>
-                            <i class="devicon-socketio-plain colored"></i>
-                            <i class="devicon-git-plain colored"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <br><br>
-
-            <div class="grid portfolio-item" style="flex-wrap: wrap-reverse;">
-                <div class="col-6">
-                    <div data-aos="fade-up">
-                        <h2>GAP (Grupo Aeroportuario del Pacífico) app</h2>
-    
-                        <p class="text-size-s">
-                            For the airport group GAP, we built an app with features such as paying for goods & services at the airport, tracking the status of your flight, Facebook API integration & VIP memberships management.
-                        </p>
-
-                        <p class="text-size-s">
-                            We implemented an MVC project structure architecture with Dependency Injection with KODEIN, Jetpack libraries such as Room & Retrofit, and a Single Activity + Fragments UI approach.
-                        </p>
-    
-                        <p>
-                            <small class="text-main">Technologies:</small>
-                        </p>
-    
-                        <div>
-                            <i class="devicon-android-plain colored"></i>
-                            <i class="devicon-kotlin-plain colored"></i>
-                            <i class="devicon-firebase-plain colored"></i>
-                            <i class="devicon-nodejs-plain colored"></i>
-                            <i class="devicon-git-plain colored"></i>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6 text-center">
-                    <a target="_blank" href="https://play.google.com/store/apps/details?id=mx.com.aeropuertosgap.mobile.gapapp&hl=es_MX">
-                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/gap.webp" alt="">
-                    </a>
-                </div>
-            </div>
-
-            <br><br>
-
-            <div class="grid portfolio-item">
-                <div class="col-6 text-center">
-                    <a target="_blank" href="https://play.google.com/store/apps/details?id=mx.app.baz.superapp&hl=es&gl=es">
-                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/bazsuperapp.webp" alt="">
-                    </a>
-                </div>
-                <div class="col-6">
-                    <div data-aos="fade-up">
-                        <h5>BAZ Superapp for Banco Azteca</h5>
-    
-                        <p class="text-size-s">
-                            While working at Wizeline, I contributed to this project with code refactoring & clean architecture implementation.
-                        </p>
-
-                        <p class="text-size-s">
-                            The original code base was built with Java & the old Android Views approach, so the client wanted the app to go througha code refactor to implement a better architectural patter, Jetpack Compose & the Kotlin programming language.
-                        </p>
-    
-                        <p>
-                            <small class="text-main">Technologies:</small>
-                        </p>
-    
-                        <div>
-                            <i class="devicon-android-plain colored"></i>
-                            <i class="devicon-kotlin-plain colored"></i>
-                            <i class="devicon-jetpackcompose-plain"></i>
-                            <i class="devicon-androidstudio-plain colored"></i>
-                            <i class="devicon-git-plain colored"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
 
     <!-- CONTACT SECTION -->
     <div id="contact" class="site-section white">

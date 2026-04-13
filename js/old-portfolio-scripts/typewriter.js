@@ -6,12 +6,12 @@ var typewriter = new Typewriter(developer, {
 
 typewriter
 /*     .typeString('Mobile Apps Developer') */
-    .typeString("I'm a Software Engineer focused on Android apps development.")
+    .typeString("I'm a Software Engineer focused on mobile apps development.")
     .pauseFor(2500)
     .deleteAll()
 /*     .typeString('Software Engineer') */
 
-    .typeString("I've also worked with Full Stack technologies.")
+    .typeString("I've also worked with the main Full Stack technologies.")
     .pauseFor(2500)
     .deleteAll()
 /*     .typeString('AI Coding Enthusiast') */
