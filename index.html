@@ -1,521 +1,655 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Android Developer Portfolio</title>
-  <meta name="description" content="Android Developer specializing in building exceptional mobile experiences with Kotlin and Jetpack Compose">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css">
-  <link rel="stylesheet" href="css/main.css">
-  <link rel="stylesheet" href="css/navigation.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/about.css">
-  <link rel="stylesheet" href="css/experience.css">
-  <link rel="stylesheet" href="css/projects.css">
-  <link rel="stylesheet" href="css/tech-stack.css">
-  <link rel="stylesheet" href="css/contact.css">
-  <link rel="stylesheet" href="css/footer.css">
-  <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/animations.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>Software Engineer • Android Apps Developer • AI Software Developer</title>
+    <meta name="description" content="Software Enginer with years of experience in Android apps development & the main frontend & backend technologies.">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css">
+
+    <!-- My minified CSS frameworks -->
+    <link rel="stylesheet" href="css/my-frameworks/coraline.min.css">
+    <link rel="stylesheet" href="css/my-frameworks/flexboxlayout.min.css">
+    
+    <link rel="stylesheet" href="css/old-portfolio-css/portfolio.css">
+    <link rel="stylesheet" href="css/old-portfolio-css/timeline.css">
+    <link rel="stylesheet" href="css/old-portfolio-css/profile-img.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
-  <!-- Navigation -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="logo">Software Engineer</a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#tech">Tech Stack</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"/>
-            <line x1="12" y1="1" x2="12" y2="3"/>
-            <line x1="12" y1="21" x2="12" y2="23"/>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-            <line x1="1" y1="12" x2="3" y2="12"/>
-            <line x1="21" y1="12" x2="23" y2="12"/>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-          </svg>
-        </button>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
-  </nav>
+    <!-- <div style="position: fixed; top: 0; bottom: 0; right: 0; left: 0;" id="particles-js"></div> -->
 
-  <main>
-    <!-- Hero Section -->
-    <section id="hero">
-      <div class="hero-content">
-        <div class="hero-text fade-in">
-          <h1>Israel Diaz de Leon N</h1>
-          <p class="title">Software Engineer | Android Developer</p>
-          <p>I craft exceptional mobile experiences using Kotlin, Jetpack libraries & MVVM architecture. Recently, I've been learning how to boost my productivity through AI pair programming.</p>
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">
-              Projects
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </a>
-            <a href="#contact" class="btn btn-secondary">Contact</a>
-          </div>
+    <nav class="navbar fixed">
+
+        <!-- This link will stay here on mobile and tablet -->
+        <a class="link" data-section="home">Software Engineer</a>
+    
+        <!-- CSS animated menu icon -->
+        <input class="menu-toggle" type="checkbox" id="menu-trigger">
+        <label style="margin-left: auto;" class="burger-btn" for="menu-trigger">
+            <span class="burger-icon"></span>
+        </label>
+
+        <!-- This content will be responsive on mobile and tablet -->
+        <div class="navbar-content">
+            <div class="navbar-end">
+                <a class="link text-main" data-section="technologies">
+                    Tech Stack
+                </a>
+                <a class="link text-main" data-section="experience">
+                    Experience
+                </a>
+                <a class="link text-main" data-section="portfolio">
+                    Projects
+                </a>
+                <a class="link text-main" data-section="contact">
+                    Contact
+                </a>
+            </div>
+
         </div>
-        <div class="hero-visual fade-in">
-          <div class="android-graphic">
-            <div class="phone-mockup">
-              <div class="phone-screen">
-                <svg class="android-icon" viewBox="0 0 24 24">
-                  <path d="M6 18c0 .55.45 1 1 1h1v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h2v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8C2.67 8 2 8.67 2 9.5v7c0 .83.67 1.5 1.5 1.5S5 17.33 5 16.5v-7C5 8.67 4.33 8 3.5 8zm17 0c-.83 0-1.5.67-1.5 1.5v7c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5zm-4.97-5.84l1.3-1.3c.2-.2.2-.51 0-.71-.2-.2-.51-.2-.71 0l-1.48 1.48C13.85 1.23 12.95 1 12 1c-.96 0-1.86.23-2.66.63L7.85.15c-.2-.2-.51-.2-.71 0-.2.2-.2.51 0 .71l1.31 1.31C6.97 3.26 6 5.01 6 7h12c0-1.99-.97-3.75-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/>
-                </svg>
-              </div>
-            </div>
-            <div class="floating-elements">
-              <div class="floating-element">Kotlin</div>
-              <div class="floating-element">Jetpack Compose</div>
-              <div class="floating-element">Clean Architecture</div>
-              <div class="floating-element">Hilt</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    
+    </nav>
 
-    <!-- About Section -->
-    <section id="about">
-      <div class="about-content fade-in">
-        <span class="section-label">About</span>
-        <h2>Building Android apps since 2017</h2>
-        <p>I'm a passionate Android Developer with a focus on creating the most stable, functional and well written mobile applications.</p>
-        <p>Currently, I specialize in <strong>Kotlin</strong> & <strong>Jetpack Components</strong>, following the modern Android development practices including clean architecture, dependency injection with <strong>Hilt</strong>, and reactive programming with <strong>Coroutines</strong> and <strong>Flows</strong>.</p>
-        <p>I too have some experience with the main Full Stack technologies, which gives me a clear image of the whole picture regarding building any type of mobile application.</p>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience">
-      <span class="section-label">Experience</span>
-      <div class="experience-list">
-        <div class="experience-item fade-in">
-          <span class="experience-date">OCT 19 - FEB 26</span>
-          <div class="experience-details">
-            <h3>Semi Sr Android Developer</h3>
-            <p class="company">Remote position at Lumston</p>
-            <p>I worked at Lumston as a Semi Sr. Android developer. While being there I had the opportunity to build multiple apps from scratch, for airports/airlines like GAP (Grupo Aeroportuario del Pacífico) and Viva Aerobus. Since these apps offered real-time flight status tracking we also implemented technologies like Socket IO & FCM (Firebase Cloud Messaging).</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Android + Kotlin</span>
-              <span class="tech-tag">MVVM</span>
-              <span class="tech-tag">Jetpack Compose</span>
-              <span class="tech-tag">Coroutines</span>
-              <span class="tech-tag">Hilt</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="experience-item fade-in">
-          <span class="experience-date">AUG 22 - FEB 23</span>
-          <div class="experience-details">
-            <h3>Android Developer LVL 2 (Semi Sr)</h3>
-            <p class="company">Remote position at Wizeline</p>
-            <p>While working at Wizeline as an Android Developer LVL 2 (Semi Sr), I was part of a team which provided support for Banco Azteca’s app, BAZ SUPER APP. The team also worked on the refactor of their old UI implementation, which was built with XML, so the main focus was to refactor the entire app to implement Jetpack Compose and the Kotlin programming language.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Android + Kotlin</span>
-              <span class="tech-tag">MVVM</span>
-              <span class="tech-tag">Jetpack Compose</span>
-              <span class="tech-tag">Room</span>
-              <span class="tech-tag">Retrofit</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="experience-item fade-in">
-          <span class="experience-date">MAY 20 - OCT 20</span>
-          <div class="experience-details">
-            <h3>Android Developer</h3>
-            <p class="company">Remote position at TS4 Strategy</p>
-            <p>At TS4 I was hired as an Android Developer and I worked remotely with the team. We mainly provided support, bug fixing & new features development for the company AB InBev. Their app consisted of an implementation of Google Maps & multiple business features to allow their employees to ship their different beer products to their store clients.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Android + Java</span>
-              <span class="tech-tag">MVC</span>
-              <span class="tech-tag">Single Activity App</span>
-              <span class="tech-tag">SQLite</span>
-              <span class="tech-tag">Google Maps API</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="experience-item fade-in">
-          <span class="experience-date">MAR 18 - OCT 19</span>
-          <div class="experience-details">
-            <h3>Full Stack Developer</h3>
-            <p class="company">On-site at IC Chat SA de CV</p>
-            <p>At my second job I was hired mainly as a Jr Android Developer. However, while working at IC Chat SA de CV, I also had to work from time to time on bug fixing and code maintenance on the backend side of the app, which was built using PHP, Laravel framework & MySQL.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Android + Java</span>
-              <span class="tech-tag">FCM</span>
-              <span class="tech-tag">SocketIO</span>
-              <span class="tech-tag">PHP</span>
-              <span class="tech-tag">REST APIs</span>
-              <span class="tech-tag">MySQL</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="experience-item fade-in">
-          <span class="experience-date">MAY 17 - MAR 18</span>
-          <div class="experience-details">
-            <h3>Full Stack Developer</h3>
-            <p class="company">On-site at Solidusystems</p>
-            <p>At my first job I started as a Full Stack Developer. I worked on dashboard websites for the company BouMatic, on both the backend and frontend side of the app. We used a combination of NodeJS with an MVC framework, PostgreSQL & the usual frontend technologies at the time.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">NodeJS</span>
-              <span class="tech-tag">PHP</span>
-              <span class="tech-tag">HTML</span>
-              <span class="tech-tag">CSS</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">Android + Java</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-      <span class="section-label">Projects</span>
-      <div class="projects-grid">
-        <div class="project-card fade-in">
-          <div class="project-image">
-            <img height="200" src="img/viva_logo_transparent.webp" alt="VB Linq app for Viva Aerobus logo">
-          </div>
-          <div class="project-content">
-            <h3>VB Linq app for Viva Aerobus</h3>
-            <p>For this app, we took the modern approach with Jetpack Compose, ViewModel, Lifecycle, Room, Retrofit & Hilt. The main feature of the app was to provide real time flight status tracking, and also a chat for the aircrew members.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Compose</span>
-              <span class="tech-tag">MVVM</span>
-              <span class="tech-tag">Room</span>
-              <span class="tech-tag">Hilt</span>
-            </div>
-            <div class="project-links" style="margin-top: 1rem;">
-              <!-- <a href="#" class="project-link">
-                <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                Code
-              </a> -->
-              <a target="_blank" href="https://play.google.com/store/apps/details?id=com.lumston.vblinq" class="project-link">
-                <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
-                Play Store
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card fade-in">
-          <div class="project-image">
-            <img height="150" src="img/gap_logo_transparent.png" alt="VB Linq app for Viva Aerobus logo">
-          </div>
-          <div class="project-content">
-            <h3>GAP (Grupo Aeroportuario del Pacífico) app</h3>
-            <p>For the airport group GAP, we built an app with features such as paying for goods & services at the airport, tracking the status of your flight, Facebook API integration & VIP memberships management.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">MVC</span>
-              <span class="tech-tag">Single Activity App</span>
-              <span class="tech-tag">KODEIN</span>
-            </div>
-            <div class="project-links" style="margin-top: 1rem;">
-              <!-- <a href="#" class="project-link">
-                <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                Code
-              </a> -->
-              <a target="_blank" href="https://play.google.com/store/apps/details?id=mx.com.aeropuertosgap.mobile.gapapp" class="project-link">
-                <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
-                Play Store
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card fade-in">
-          <div class="project-image">
-            <img height="200" src="img/baz_logo_transparent.png" alt="VB Linq app for Viva Aerobus logo">
-          </div>
-          <div class="project-content">
-            <h3>BAZ Superapp for Banco Azteca</h3>
-            <p>While working at Wizeline, I contributed with code refactoring & clean architecture implementation.</p>
-            <p>The app needed to implement a better architectural pattern, Jetpack Compose & the Kotlin programming language.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Kotlin</span>
-              <span class="tech-tag">Compose</span>
-              <span class="tech-tag">Coroutines</span>
-            </div>
-            <div class="project-links" style="margin-top: 1rem;">
-              <!-- <a href="#" class="project-link">
-                <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                Code
-              </a> -->
-              <a target="_blank" href="https://play.google.com/store/apps/details?id=mx.app.baz.superapp" class="project-link">
-                <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
-                Play Store
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- <div class="project-card fade-in">
-          <div class="project-image" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">
-            <svg viewBox="0 0 24 24">
-              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
-            </svg>
-          </div>
-          <div class="project-content">
-            <h3>NewsFlow</h3>
-            <p>Modern news aggregator with personalized feeds, offline reading, and beautiful Material Design 3 interface.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Compose</span>
-              <span class="tech-tag">Paging 3</span>
-              <span class="tech-tag">Coil</span>
-            </div>
-            <div class="project-links" style="margin-top: 1rem;">
-              <a href="#" class="project-link">
-                <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                Code
-              </a>
-              <a href="#" class="project-link">
-                <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
-                Play Store
-              </a>
-            </div>
-          </div>
-        </div> -->
-
-      </div>
-    </section>
-
-    <!-- Tech Stack Section -->
-    <section id="tech">
-      <span class="section-label">Tech Stack</span>
-      <div class="tech-grid">
-        <div class="tech-category fade-in">
-          <h3>Languages</h3>
-          <div class="tech-list">
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="colored devicon-kotlin-plain"></i>
-              </div>
-              Kotlin
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="colored devicon-java-plain"></i>
-              </div>
-              Java
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="colored devicon-swift-plain"></i>
-              </div>
-              Swift
-            </div>
-          </div>
-        </div>
-
-        <div class="tech-category fade-in">
-          <h3>Android</h3>
-          <div class="tech-list">
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-jetpackcompose-plain"></i>
-              </div>
-              Jetpack Compose
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="colored devicon-android-plain"></i>
-              </div>
-              Android SDK
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-gradle-plain"></i>
-              </div>
-              Gradle
-            </div>
-          </div>
-        </div>
-
-        <div class="tech-category fade-in">
-          <h3>Architecture</h3>
-          <div class="tech-list">
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              </div>
-              MVVM / MVC / MVP
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              </div>
-              Clean Architecture
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              </div>
-              Hilt DI
-            </div>
-          </div>
-        </div>
-
-        <div class="tech-category fade-in">
-          <h3>Libraries</h3>
-          <div class="tech-list">
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              </div>
-              Coroutines / Flow
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              </div>
-              Retrofit / OkHttp
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              </div>
-              Room Database
-            </div>
-          </div>
-        </div>
-
-        <div class="tech-category fade-in">
-          <h3>Tools</h3>
-          <div class="tech-list">
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-androidstudio-plain"></i>
-              </div>
-              Android Studio
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-git-plain colored"></i>
-              </div>
-              Git / GitHub
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-firebase-plain colored"></i>
-              </div>
-              Firebase
-            </div>
-          </div>
-        </div>
-
-        <div class="tech-category fade-in">
-          <h3>Frontend</h3>
-          <div class="tech-list">
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-html5-plain colored"></i>
-              </div>
-              HTML
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-css3-plain colored"></i>
-              </div>
-              CSS
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-javascript-plain colored"></i>
-              </div>
-              JavaScript
-            </div>
-          </div>
-        </div>
-
-        <div class="tech-category fade-in">
-          <h3>Backend</h3>
-          <div class="tech-list">
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-nodejs-plain colored"></i>
-              </div>
-              NodeJS
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-mysql-plain"></i>
-              </div>
-              MySQL
-            </div>
-            <div class="tech-item">
-              <div class="tech-item-icon">
-                <i class="devicon-postgresql-plain"></i>
-              </div>
-              PostgreSQL
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-      <div class="contact-content fade-in">
-        <span class="section-label">Contact</span>
-        <h2>Let's work together</h2>
-        <p>I'm currently open to new opportunities. Whether you have a question or just want to say hi, feel free to reach out!</p>
+    <!-- MAIN HOME SECTION -->
+    <div id="home" class="site-section white">
         
-        <a href="mailto:isra.frontend@gmail.com" class="contact-email">
-          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-          isra.frontend@gmail.com
-        </a>
+        <div style="position: absolute;
+            top: 0; bottom: 0; right: 0; left: 0;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-image: url(https://images.pexels.com/photos/943096/pexels-photo-943096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940);"></div>
+        
+        <div style="position: absolute;
+            top: 0; bottom: 0; right: 0; left: 0;
+            background: #101010; opacity: 0.25;"></div>
+        
+        <div class="content below-navbar">
+            <div class="text-white" style="align-items: center;">
+                <div data-aos="fade-up" style="text-align: center;">
 
-        <div class="social-links">
-          <a href="https://linkedin.com/in/isradeleon" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-          <a href="https://github.com/isradeleon" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
-            <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-          </a>
+                    <!-- <div class="circle-1"></div>
+
+                    <div class="circle-2"></div>
+
+                    <div class="circle-3"></div> -->
+
+                    <div class="circular-img profile" id="profile-img" style="background-image: url(img/recent_picture.jpeg); border: 3px white solid;"></div>
+                
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="150" style="padding: 20px;">
+                    <h1 class="bold" style="margin-top: 0; margin-bottom: 0; font-size: 2.22rem;">Israel Diaz de Leon N</h1>
+                    
+                    <p id="developer" style="margin-top: 10px;" class="below-title"></p>
+                    
+                    <!-- <div>
+                        <p class="below-title">
+                            I’m a Software Engineer who loves his craft. Building software since 2017.
+                        </p>
+                    </div> -->
+                    
+                    <p class="text-size-5 text-main-light">
+                        <a class="hoverable" target="_blank" href="mailto:isra.frontend@gmail.com">
+                            <i class="fab fa-google"></i>
+                        </a>
+                        • 
+                        <a class="hoverable" target="_blank" href="https://www.linkedin.com/in/isradeleon/">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        • 
+                        <a class="hoverable" target="_blank" href="https://github.com/isradeleon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </p>
+                </div>
+            </div>
         </div>
-      </div>
-    </section>
-  </main>
 
-  <!-- Footer -->
-  <footer>
-    <p>
-      <i>
-        Built with ☕ at 2am in the morning... jk.
-      </i>
-    </p>
-  </footer>
+    </div>
 
-  <script src="js/main.js"></script>
+    <!-- TECH STACK SECTION -->
+    <div id="technologies" class="site-section white below-navbar" style="padding-bottom: 50px;">
+
+        <!-- <div style="position: absolute;
+            top: 0; bottom: 0; right: 0; left: 0;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-image: url(https://images.pexels.com/photos/956999/milky-way-starry-sky-night-sky-star-956999.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940);"></div>
+
+        <div style="position: absolute;
+            top: 0; bottom: 0; right: 0; left: 0;
+            background: black; opacity: 0.7;"></div> -->
+
+        <div class="content technologies">
+            <div class="grid">
+                <div class="col-12">
+                    <h1 class="bold" style="text-align: center;">Tech Stack</h1>
+                    <p class="below-title text-center">Technologies, systems & tools I'm proficient in.</p>
+                </div>
+                
+                <div class="col-12">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h5>Android development</h5>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="colored devicon-android-plain"></i>
+                                AndroidSDK
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
+                                <i class="colored devicon-kotlin-plain"></i>
+                                Kotlin
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="100" class="flex column items-center tech-stack">
+                                <i class="colored devicon-java-plain"></i>
+                                Java
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="150" class="flex column items-center tech-stack">
+                                <i class="devicon-jetpackcompose-plain"></i>
+                                Jetpack
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="200" class="flex column items-center tech-stack">
+                                <i class="colored devicon-androidstudio-plain"></i>
+                                MVVM
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="250" class="flex column items-center tech-stack">
+                                <i class="devicon-androidstudio-plain"></i>
+                                Clean Arch
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="300" class="flex column items-center tech-stack">
+                                <i class="colored devicon-sqlite-plain"></i>
+                                Room
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="350" class="flex column items-center tech-stack">
+                                <i class="colored devicon-gradle-plain"></i>
+                                Gradle
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="400" class="flex column items-center tech-stack">
+                                <i class="colored devicon-socketio-plain"></i>
+                                SocketIO
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="450" class="flex column items-center tech-stack">
+                                <i class="colored devicon-firebase-plain"></i>
+                                FCM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h5>Full Stack</h5>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="colored devicon-html5-plain"></i>
+                                HTML
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
+                                <i class="colored devicon-css3-plain-wordmark"></i>
+                                CSS
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="100" class="flex column items-center tech-stack">
+                                <i class="colored devicon-javascript-plain"></i>
+                                JS
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="150" class="flex column items-center tech-stack">
+                                <i class="colored devicon-nodejs-plain"></i>
+                                NodeJS
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="200" class="flex column items-center tech-stack">
+                                <i class="colored devicon-php-plain"></i>
+                                PHP
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="250" class="flex column items-center tech-stack">
+                                <i class="colored devicon-mysql-plain"></i>
+                                MySQL
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="300" class="flex column items-center tech-stack">
+                                <i class="colored devicon-postgresql-plain"></i>
+                                PostgreSQL
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h5>iOS</h5>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="colored devicon-apple-plain"></i>
+                                Native iOS
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
+                                <i class="colored devicon-swift-plain"></i>
+                                Swift
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="100" class="flex column items-center tech-stack">
+                                <i class="colored devicon-xcode-plain"></i>
+                                Storyboard
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="150" class="flex column items-center tech-stack">
+                                <i class="devicon-json-plain"></i>
+                                Networking
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="150" class="flex column items-center tech-stack">
+                                <i class="devicon-xcode-plain"></i>
+                                UIKit
+                            </div>
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="devicon-swift-plain"></i>
+                                Swift UI
+                            </div>
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="colored devicon-realm-plain"></i>
+                                Realm
+                            </div>
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="devicon-xcode-plain"></i>
+                                MVC
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+
+                <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h5>Version control</h5>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="colored devicon-git-plain"></i>
+                                Git
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="50" class="flex column items-center tech-stack">
+                                <i class="colored devicon-github-plain"></i>
+                                Github
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="100" class="flex column items-center tech-stack">
+                                <i class="colored devicon-gitlab-plain"></i>
+                                Gitlab
+                            </div>
+                            <!-- <div data-aos="fade-up" class="flex column items-center tech-stack">
+                                <i class="colored devicon-bitbucket-plain"></i>
+                                Bitbucket
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="col-6">
+                    <div class="left-bar" style="padding-left: 20px">
+                        <h5>Operating Systems</h5>
+                        <div style="padding: 0px;" class="flex wrap">
+                            <i data-aos="fade-up" data-aos-delay="100" class="colored devicon-windows11-plain"></i>
+                            <i data-aos="fade-up" class="colored devicon-linux-plain"></i>
+                            <i data-aos="fade-up" data-aos-delay="120" class="colored devicon-apple-plain"></i>
+                        </div>
+                    </div>
+                </div> -->
+
+            </div>    
+        </div>
+    </div>
+
+    <!-- WORK EXPERIENCE SECTION -->
+    <div id="experience" class="site-section white">
+
+        <div class="content below-navbar">
+            
+            <h1 class="text-center bold">Experience</h1>
+            <p class="below-title text-center">My experience since 2017.</p>
+
+            <!-- Lumston -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left"></div>
+                    <div class="col-6">
+                        <div data-aos="fade-up" class="timeline-item">
+                            <div class="flex items-center">
+                                <div>
+                                    <h5>
+                                        Semi Sr Android Developer
+                                    </h5>
+                                    <span class="text-size-s">Remote position at Lumston</span><br>
+                                    <span class="text-main text-size-s">OCT 19 - FEB 26</span>
+                                </div>
+                            </div>
+                            <p class="text-size-s"> 
+                                I worked at Lumston as a Semi Sr. Android developer. 
+                                While being there I had the opportunity to build multiple apps from 
+                                scratch, for airports/airlines like GAP (Grupo Aeroportuario 
+                                del Pacífico) and Viva Aerobus. Since these apps offered real-time flight status 
+                                tracking we also implemented technologies like Socket IO & FCM (Firebase Cloud Messaging).
+                            </p><br>
+                            <div>
+                                <i class="devicon-android-plain colored"></i>
+                                <i class="devicon-kotlin-plain colored"></i>
+                                <i class="devicon-jetpackcompose-plain"></i>
+                                <i class="devicon-firebase-plain colored"></i>
+                                <i class="devicon-socketio-plain colored"></i>
+                                <i class="devicon-git-plain colored"></i>
+                                <i class="devicon-github-plain colored"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WIZELINE -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left">
+                        <div data-aos="fade-up" class="timeline-item">
+                            <div class="flex items-center justify-end">
+                                <div>
+                                    <h5>
+                                        Android Developer LVL 2
+                                    </h5>
+                                    <span class="text-size-s">Remote position at Wizeline</span><br>
+                                    <span class="text-main text-size-s">AUG 22 - FEB 23</span>
+                                </div>
+                            </div>
+                            <p class="text-size-s">
+                                While working at Wizeline as an Android Developer 
+                                LVL 2 (Semi Sr), I was part of a team which provided support for 
+                                Banco Azteca’s app, BAZ SUPER APP. The team also worked on the refactor 
+                                of their old UI implementation, which was built with XML, so the main 
+                                focus was to refactor the entire app to implement Jetpack Compose and 
+                                the Kotlin programming language.
+                            </p><br>
+                            <div>
+                                <i class="devicon-android-plain colored"></i>
+                                <i class="devicon-kotlin-plain colored"></i>
+                                <i class="devicon-jetpackcompose-plain"></i>
+                                <i class="devicon-androidstudio-plain colored"></i>
+                                <i class="devicon-git-plain colored"></i>
+                                <i class="devicon-github-plain colored"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                    </div>
+                </div>
+            </div>
+
+            <!-- TS4 -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left"></div>
+                    <div class="col-6">
+                        <div data-aos="fade-up" class="timeline-item">
+                            <div class="flex items-center">
+                                <div>
+                                    <h5>
+                                        Android Developer
+                                    </h5>
+                                    <span class="text-size-s">Remote position at TS4 Strategy</span><br>
+                                    <span class="text-main text-size-s">MAY 20 - OCT 20</span>
+                                </div>
+                            </div>
+                            <p class="text-size-s">
+                                At TS4 I was hired as an Android Developer and 
+                                I worked remotely with the team. We mainly provided support, 
+                                bug fixing & new features development for the company AB InBev. 
+                                Their app consisted of an implementation of Google Maps & multiple 
+                                business features to allow their employees to ship their different 
+                                beer products to their store clients.
+                            </p><br>
+                            <div>
+                                <i class="devicon-android-plain colored"></i>
+                                <i class="devicon-java-plain colored"></i>
+                                <i class="devicon-sqlite-plain colored"></i>
+                                <i class="devicon-google-plain colored"></i>
+                                <i class="devicon-git-plain colored"></i>
+                                <i class="devicon-github-plain colored"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ICOMM -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left">
+                        <div data-aos="fade-up" class="timeline-item">
+                            <div class="flex items-center justify-end">
+                                <div>
+                                    <h5>
+                                        Full Stack Developer
+                                    </h5>
+                                    <span class="text-size-s">On-site at IC Chat SA de CV</span><br>
+                                    <span class="text-main text-size-s">MAR 18 - OCT 19</span>
+                                </div>
+                            </div>
+                            <p class="text-size-s">
+                                At my second job I was hired mainly as a Jr Android Developer. 
+                                However, while working at IC Chat SA de CV, 
+                                I also had to work from time to time on bug fixing 
+                                and code maintenance on the backend side of the app, 
+                                which was built using PHP, Laravel framework & MySQL.
+                            </p><br>
+                            <div>
+                                <i class="devicon-android-plain colored"></i>
+                                <i class="devicon-java-plain colored"></i>
+                                <i class="devicon-sqlite-plain colored"></i>
+                                <i class="devicon-firebase-plain colored"></i>
+                                <i class="devicon-laravel-plain colored"></i>
+                                <i class="devicon-mysql-plain colored"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solidusystems -->
+            <div class="timeline-container">
+                <span class="timeline"></span>
+                <span class="timeline-dot"></span>
+                <div class="grid">
+                    <div class="col-6 timeline-left"></div>
+                    <div class="col-6">
+                        <article data-aos="fade-up" class="timeline-item">
+                            <div class="flex items-center">
+                                <div>
+                                    <h5>
+                                        Full Stack Developer
+                                    </h5>
+                                    <span class="text-size-s">On-site at Solidusystems</span><br>
+                                    <span class="text-main text-size-s">MAY 17 - MAR 18</span>
+                                </div>
+                            </div>
+                            <p class="text-size-s">
+                                At my first job I started as a Full Stack Developer. 
+                                I worked on dashboard websites for the company BouMatic, 
+                                on both the backend and frontend side of the app. 
+                                We used a combination of NodeJS with an MVC framework, 
+                                PostgreSQL & the usual frontend technologies at the time.
+                            </p><br>
+                            <div>
+                                <i class="devicon-html5-plain colored"></i>
+                                <i class="devicon-css3-plain colored"></i>
+                                <i class="devicon-javascript-plain colored"></i>
+                                <i class="devicon-bootstrap-plain colored"></i>
+                                <i class="devicon-nodejs-plain colored"></i>
+                                <i class="devicon-postgresql-plain colored"></i>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    
+    <br><br>
+
+    <!-- PORTFOLIO SECTION -->
+    <div id="portfolio" class="site-section white">
+
+        <div class="content below-navbar">
+            
+            <h1 class="text-center bold">Projects</h1>
+            <p class="below-title text-center">Some relevant projects & apps I've built | contributed to.</p>
+
+            <div class="grid portfolio-item">
+                <div class="col-6 text-center">
+                    <a target="_blank" href="https://play.google.com/store/apps/details?id=com.lumston.vblinq&hl=es_MX">
+                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/vblinq_chat.webp" alt="">
+                    </a>
+                </div>
+                <div class="col-6">
+                    <div data-aos="fade-up">
+                        <h2>VB Linq app for Viva Aerobus</h2>
+    
+                        <p class="text-size-s">
+                            This app was built with the clean architeture design pattern & MVVM in mind. We incorporated modern Jetpack components such as ViewModel, Lifecycle, Room database, Retrofit & Compose.
+                        </p>
+
+                        <p class="text-size-s">
+                            The main features of the app were to provide real time flight status tracking, a chat for the aircrew members & other business logic centered CRUD operations.
+                        </p>
+    
+                        <p>
+                            <small class="text-main">Technologies:</small>
+                        </p>
+    
+                        <div>
+                            <i class="devicon-android-plain colored"></i>
+                            <i class="devicon-kotlin-plain colored"></i>
+                            <i class="devicon-jetpackcompose-plain"></i>
+                            <i class="devicon-socketio-plain colored"></i>
+                            <i class="devicon-git-plain colored"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <br><br>
+
+            <div class="grid portfolio-item" style="flex-wrap: wrap-reverse;">
+                <div class="col-6">
+                    <div data-aos="fade-up">
+                        <h2>GAP (Grupo Aeroportuario del Pacífico) app</h2>
+    
+                        <p class="text-size-s">
+                            For the airport group GAP, we built an app with features such as paying for goods & services at the airport, tracking the status of your flight, Facebook API integration & VIP memberships management.
+                        </p>
+
+                        <p class="text-size-s">
+                            We implemented an MVC project structure architecture with Dependency Injection with KODEIN, Jetpack libraries such as Room & Retrofit, and a Single Activity + Fragments UI approach.
+                        </p>
+    
+                        <p>
+                            <small class="text-main">Technologies:</small>
+                        </p>
+    
+                        <div>
+                            <i class="devicon-android-plain colored"></i>
+                            <i class="devicon-kotlin-plain colored"></i>
+                            <i class="devicon-firebase-plain colored"></i>
+                            <i class="devicon-nodejs-plain colored"></i>
+                            <i class="devicon-git-plain colored"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 text-center">
+                    <a target="_blank" href="https://play.google.com/store/apps/details?id=mx.com.aeropuertosgap.mobile.gapapp&hl=es_MX">
+                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/gap.webp" alt="">
+                    </a>
+                </div>
+            </div>
+
+            <br><br>
+
+            <div class="grid portfolio-item">
+                <div class="col-6 text-center">
+                    <a target="_blank" href="https://play.google.com/store/apps/details?id=mx.app.baz.superapp&hl=es&gl=es">
+                        <img class="project-img" data-aos="fade-up" src="img/old_portfolio_imgs/bazsuperapp.webp" alt="">
+                    </a>
+                </div>
+                <div class="col-6">
+                    <div data-aos="fade-up">
+                        <h5>BAZ Superapp for Banco Azteca</h5>
+    
+                        <p class="text-size-s">
+                            While working at Wizeline, I contributed to this project with code refactoring & clean architecture implementation.
+                        </p>
+
+                        <p class="text-size-s">
+                            The original code base was built with Java & the old Android Views approach, so the client wanted the app to go througha code refactor to implement a better architectural patter, Jetpack Compose & the Kotlin programming language.
+                        </p>
+    
+                        <p>
+                            <small class="text-main">Technologies:</small>
+                        </p>
+    
+                        <div>
+                            <i class="devicon-android-plain colored"></i>
+                            <i class="devicon-kotlin-plain colored"></i>
+                            <i class="devicon-jetpackcompose-plain"></i>
+                            <i class="devicon-androidstudio-plain colored"></i>
+                            <i class="devicon-git-plain colored"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <div id="contact" class="site-section white">
+        <div class="content text-center">
+            <div data-aos="fade-in" data-aos-anchor-placement="top-center">
+                <h1 class="bold" style="margin: 0;">Let's build something together!</h1>
+                <p style="margin-top: 5px;">Email: software.isra@gmail.com</p>
+                <div class="text-size-5 text-main">
+                    <a class="hoverable" target="_blank" href="mailto:software.isra@gmail.com">
+                        <i class="fab fa-google"></i>
+                    </a> • 
+                    <a class="hoverable" target="_blank" href="https://www.linkedin.com/in/isradeleon/">
+                        <i class="fab fa-linkedin"></i>
+                    </a> • 
+                    <a class="hoverable" target="_blank" href="https://github.com/isradeleon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>  
+            </div>    
+        </div>
+    </div>
+    
+    <!-- FOOTER -->
+    <footer style="position: relative;">
+        <div class="container">
+            <p class="text-size-xs">Built by hand, with ❤️ & tons of coffee.</p>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <script src="js/old-portfolio-scripts/typewriter.js"></script>
+    <script src="js/old-portfolio-scripts/scroll-behavior.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
 </body>
 </html>
